@@ -1,0 +1,549 @@
+; AlignmentTools language file - UTF-8, key=value. Escapes: \n \t \\ \s(space at either end)
+@code=xx   ; <- ISO code, must equal the file name
+; (rename this file to <code>.lng, e.g. ja.lng)
+@name=Name in English
+@native=Name in the language itself
+
+[system]
+sys.pickLanguage=Select language
+sys.languageSet=Language set to
+sys.keywordError=User input is a keyword
+cs.valdNotFound=\s was not found; elevation, gradient and related data cannot be calculated. The default value 0 is used.
+
+[vba]
+; 個  [ChainageMark]
+txt.countUnit=
+; 選取一條直線：   [AdjustLineAngle]
+prm.selectALine=Select a line:\s
+; 基準點:   [AdjustLineAngle]
+prm.basePoint=Base point:\s
+; 請選取第一條直線後，再選取第二條直線。  [CreateAlignment]
+prm.selectTheFirstLineThen=Select the first line, then the second line.
+; 起迄的半徑值相同，請重新設定。  [CreateAlignmentCurve]
+msg.theStartAndEndRadii=The start and end radii are the same. Please set them again.
+; 錯誤！  [CreateAlignmentCurve]
+msg.error=Error!
+; 聚合線沒有擴充資訊，無法提取前末切線方位角  [CreateAlignmentCurve]
+msg.thePolylineHasNoExtended=The polyline has no extended data, so the first and last tangent azimuths cannot be extracted.
+; 水平線型檔 (*H.ALD)|*.ALD  [CreatePlanProfile]
+txt.horizontalAlignmentFilesHAld=Horizontal alignment files (*H.ALD)|*.ALD
+; 選取欲開啟的檔案  [CreatePlanProfile]
+txt.selectTheFileToOpen=Select the file to open
+; 垂直線型檔 (*V.ALD)|*.ALD  [CreatePlanProfile]
+txt.verticalAlignmentFilesVAld=Vertical alignment files (*V.ALD)|*.ALD
+; 請選取圓曲線，否則按右鍵取消選取：   [CurveDataInput]
+prm.selectACircularCurveOr=Select a circular curve, or right-click to cancel:\s
+; 選擇起始圖塊：   [DwgCheckForm]
+prm.selectTheStartBlock=Select the start block:\s
+; 選擇下一個圖塊：   [DwgCheckForm]
+prm.selectTheNextBlock=Select the next block:\s
+; 選擇Ansaldo起始圖塊(可按Enter不選取)：   [DwgCheckForm]
+prm.selectTheAnsaldoStartBlock=Select the Ansaldo start block (press Enter to skip):\s
+; 選擇Senyeh起始圖塊(可按Enter不選取)：   [DwgCheckForm]
+prm.selectTheSenyehStartBlock=Select the Senyeh start block (press Enter to skip):\s
+; 第  [DwgCheckForm]
+out.pagePrefix=Page
+;  頁 共  [DwgCheckForm]
+out.pageOf=\sof
+;  頁  [DwgCheckForm]
+out.pageSuffix=
+; 選擇一個外框圖塊：   [DwgCheckForm]
+prm.selectAFrameBlock=Select a frame block:\s
+; 輸入View起始編號：   [DwgCheckForm]
+prm.enterTheStartingViewNumber=Enter the starting View number:\s
+; 即將開啟：   [DwgCheckForm]
+ui.aboutToOpen=About to open:\s
+; 請先開啟檔案Program\Modifier.xlsx  [DwgCheckForm]
+msg.pleaseOpenTheFileProgram=Please open the file Program\\Modifier.xlsx first.
+; 圖層0有圖元  [DwgCheckForm]
+txt.layer0ContainsEntities=Layer 0 contains entities:\s
+; 圖層名稱(  [DwgCheckForm]
+txt.layerName=Layer name (
+; )非數字  [DwgCheckForm]
+txt.isNotNumeric=) is not numeric
+; 顏色(  [DwgCheckForm]
+txt.color=Color (
+; )不可使用，圖層名稱(  [DwgCheckForm]
+txt.isNotAllowedLayerName=) is not allowed, layer name (
+; 圖塊中顏色(  [DwgCheckForm]
+txt.colorInBlock=Color in block (
+; )不可使用，  [DwgCheckForm]
+txt.isNotAllowed=) is not allowed,\s
+; 圖塊中線型(  [DwgCheckForm]
+txt.linetypeInBlock=Linetype in block (
+; 線型(  [DwgCheckForm]
+txt.linetype=Linetype (
+; )不可使用  [DwgCheckForm]
+txt.isNotAllowed2=) is not allowed
+; 字型(  [DwgCheckForm]
+txt.font=Font (
+; 列出  [DwgCheckForm]
+ui.list=List\s
+; 請選取第一個物件後，再選取其他相連的物件。  [ExtractAlignmentData]
+prm.selectTheFirstObjectThen=Select the first object, then select the other connected objects.
+; 存檔名稱(限四個字元)  [ExtractAlignmentData]
+msg.fileName4CharactersMax=File name (4 characters max)
+; 無此線形檔。  [ModifyMainlineDwg]
+msg.thisAlignmentFileDoesNot=This alignment file does not exist.
+; 圖號格式不符  [ModifyMainlineDwg]
+msg.theDrawingNumberFormatIs=The drawing number format is invalid.
+;  %。  [ModifyMainlineDwg]
+out.gradientSuffix=\s%
+; ModelSpace顏色(  [Module1]
+txt.modelspaceColor=ModelSpace color (
+; ModelSpace線型(  [Module1]
+txt.modelspaceLinetype=ModelSpace linetype (
+; ModelSpace寬度係數(  [Module1]
+txt.modelspaceWidthFactor=ModelSpace width factor (
+; PaperSpace顏色(  [Module1]
+txt.paperspaceColor=PaperSpace color (
+; PaperSpace寬度係數(  [Module1]
+txt.paperspaceWidthFactor=PaperSpace width factor (
+; PaperSpace線型(  [Module1]
+txt.paperspaceLinetype=PaperSpace linetype (
+; 點位:   [Module1]
+prm.point=Point:\s
+; 文字位置:   [Module1]
+prm.textPosition=Text position:\s
+; 請選取第一條直線後，再選取第二條及第三條直線。  [ReverseCurve]
+prm.selectTheFirstLineThen2=Select the first line, then the second and third lines.
+; 請選取第二條圓曲線，否則按右鍵取消選取：   [ReverseCurve]
+prm.selectTheSecondCircularCurve=Select the second circular curve, or right-click to cancel:\s
+; 半徑  [SpaceEditor]
+lst.radius=Radius
+; 基鈑間距  [SpaceEditor]
+lst.basePlateSpacing=Base-plate spacing
+; 線形資料庫有新的更新資料，是否更新?  [Updater]
+msg.newAlignmentDataIsAvailable=New alignment data is available. Update now?
+; 有新的線形資料檔  [Updater]
+msg.newAlignmentDataFiles=New alignment data files
+; 線形程式有更新，是否更新?  [Updater]
+msg.aProgramUpdateIsAvailable=A program update is available. Update now?
+; 有新的線形程式  [Updater]
+msg.newAlignmentProgram=New alignment program
+; 已更新以下線形檔：  [Updater]
+txt.theFollowingAlignmentFilesWere=The following alignment files were updated:
+; 。 版本號：  [Updater]
+txt.version=. Version:\s
+; 插入點:   [UserForm2]
+prm.insertionPoint=Insertion point:\s
+; 至  [drawingNumber]
+out.chainageTo=\sto\s
+;  標  [drawingNumber]
+out.packageSuffix=\sPackage
+; p1點位:   [test]
+prm.p1Point=p1 point:\s
+; m1點位:   [test]
+prm.m1Point=m1 point:\s
+; p2點位:   [test]
+prm.p2Point=p2 point:\s
+; m2點位:   [test]
+prm.m2Point=m2 point:\s
+; 點位[  [test]
+prm.point2=Point [
+; (V)查看目前設定/(S)選取ALD檔  [test]
+txt.vViewSettingsSSelect=(V)View settings/(S)Select ALD file
+; /(L)左側/(R)右側/(A)往前/(D)往後/(J)設定目前圖塊為  [test]
+txt.lLeftRRightA=/(L)Left/(R)Right/(A)Fwd/(D)Back/(J)Set\s
+; /(K)設定目前圖塊為  [test]
+txt.kSetCurrentBlockTo=/(K)Set\s
+; /(N)不交替/(Y)交替/(I)間距  [test]
+txt.nNoAlternateYAlternate=/(N)No alternate/(Y)Alternate/(I)Interval
+; /(T)佈到/(E)均佈/(C)取代為圖塊  [test]
+txt.tPlaceUpToE=/(T)Place up to/(E)Distribute evenly/(C)Replace with block\s
+; /(U)復原/(X)結束]<Enter>繼續佈下一個圖塊:   [test]
+txt.uUndoXExitEnter=/(U)Undo/(X)Exit]<Enter> to place the next block:\s
+; 請選擇正確的線形  [里程標示]
+msg.pleaseSelectTheCorrectAlignment=Please select the correct alignment.
+; 扣件間距規則：  [里程標示]
+txt.fastenerSpacingRules=Fastener spacing rules:\s
+; TC前CT後  [里程標示]
+txt.beforeTcAfterCt=Before TC / after CT\s
+;  需提前反應間距。  [里程標示]
+txt.reactionSpacingIsRequiredIn=\sreaction spacing is required in advance.
+; ，將只插入單一圖塊，  [里程標示]
+txt.onlyASingleBlockWill=, only a single block will be inserted,\s
+; (I)間距 (M)多重  [里程標示]
+kw.iIntervalMMultiple=(I)Interval (M)Multiple
+; 間距=  [里程標示]
+prm.interval=Interval=
+; ，數量=  [里程標示]
+prm.count=, Count=
+; 點位[(I)間距/ (M)多重]:   [里程標示]
+prm.pointIIntervalMMultiple=Point [(I)Interval/ (M)Multiple]:\s
+; 間距:  [里程標示]
+prm.interval2=Interval:
+; 數量=  [里程標示]
+prm.count2=Count=
+; 數量:  [里程標示]
+prm.count3=Count:
+; ，即將插入  [里程標示]
+txt.aboutToInsert=, about to insert\s
+; 個圖塊，  [里程標示]
+txt.blocks=\sblocks,\s
+; 選擇要轉的字或圖塊：   [里程標示]
+prm.selectTheTextOrBlock=Select the text or block to rotate:\s
+; 左側  [里程標示]
+txt.leftSide=left side
+; 右側  [里程標示]
+txt.rightSide=right side
+; 減少  [里程標示]
+txt.decreasing=decreasing
+; 增加  [里程標示]
+txt.increasing=increasing
+; (V)查看目前設定 (S)選取ALD檔 (1)更改圖塊一 (2)更改圖塊二 (L)左側 (R)右側 (A)往前 (D)往後 (J)設定目前圖塊為  [里程標示]
+kw.vViewsettingsSSelectald1=(V)View (S)SelectALD (1)Block1 (2)Block2 (L)Left (R)Right (A)Fwd (D)Back (J)Set-
+; (K)設定目前圖塊為  [里程標示]
+txt.kSetcurrentblockto=(K)Set-
+;  (N)不交替 (Y)交替 (I)間距 (T)佈到 (E)均佈/ (C)取代為圖塊  [里程標示]
+txt.nNoalternateYAlternateI=\s(N)NoAlt (Y)Alt (I)Interval (T)PlaceTo (E)Evenly/ (C)Use-
+;  (U)復原 (X)結束  [里程標示]
+txt.uUndoXExit=\s(U)Undo (X)Exit
+; (V)查看目前設定/(S)選取ALD檔/(1)更改圖塊一：  [里程標示]
+txt.vViewSettingsSSelect2=(V)View/(S)SelectALD/(1)Block1:\s
+; /(2)更改圖塊二：  [里程標示]
+txt.2ChangeBlock2=/(2)Block2:\s
+; /(N)不交替/(Y)交替/(I)間距/(T)佈到/(E)均佈/(C)取代為圖塊  [里程標示]
+txt.nNoAlternateYAlternate2=/(N)NoAlt/(Y)Alt/(I)Interval/(T)PlaceTo/(E)Evenly/(C)Use\s
+; /(U)復原/(X)結束  [里程標示]
+txt.uUndoXExit2=/(U)Undo/(X)Exit
+; ]<Enter>繼續佈下一個圖塊:   [里程標示]
+txt.enterToPlaceTheNext=]<Enter>=next:\s
+; 目前的設定表列如下：  [里程標示]
+prm.currentSettings=Current settings:
+; 1.目前的線形檔=  [里程標示]
+prm.1AlignmentFile=1. Alignment file =\s
+; 。  [里程標示]
+txt.period=.
+; 2.圖塊一=  [里程標示]
+prm.2Block1=2. Block 1 =\s
+; ；  [里程標示]
+txt.semicolon=;\s
+; 圖塊二=  [里程標示]
+prm.block2=Block 2 =\s
+; 3.圖塊佈在線形的  [里程標示]
+prm.3BlocksArePlacedOn=3. Blocks are placed on the\s
+; 4.沿著線形往里程  [里程標示]
+prm.4PlacingAlongTheAlignment=4. Placing along the alignment in the\s
+; 的方向佈設。  [里程標示]
+prm.chainageDirection=\schainage direction.
+; 5.圖塊的間距=  [里程標示]
+prm.5BlockInterval=5. Block interval =\s
+; 公尺。  [里程標示]
+prm.m=\sm.
+; 6.目前的圖塊為  [里程標示]
+prm.6CurrentBlock=6. Current block:\s
+; 7.圖塊會交替變換。  [里程標示]
+prm.7BlocksAlternate=7. Blocks alternate.
+; 7.圖塊不交替變換。  [里程標示]
+prm.7BlocksDoNotAlternate=7. Blocks do not alternate.
+; 8.扣件的間距規定採用「  [里程標示]
+prm.8FastenerSpacingRuleIn=8. Fastener spacing rule in use: "
+; 」的規定。  [里程標示]
+prm.text=".
+; 沿線形插入圖塊  [里程標示]
+msg.insertBlocksAlongAlignment=Insert blocks along alignment
+; 圖塊名稱:  [里程標示]
+prm.blockName=Block name:
+; 圖塊佈在線形的  [里程標示]
+prm.blocksArePlacedOnThe=Blocks are placed on the\s
+; 沿著線形往里程  [里程標示]
+prm.placingAlongTheAlignmentIn=Placing along the alignment in the\s
+; 的方向佈設  [里程標示]
+prm.chainageDirection2=\schainage direction
+; 圖塊不交替變換  [里程標示]
+prm.blocksDoNotAlternate=Blocks do not alternate
+; 圖塊會交替變換  [里程標示]
+prm.blocksAlternate=Blocks alternate
+; 點位  [里程標示]
+prm.point3=Point
+; 圖塊佈設在里程：  [里程標示]
+prm.blockPlacedAtChainage=Block placed at chainage:\s
+; 。Handle=  [里程標示]
+txt.periodHandle=. Handle=
+; 。間距=  [里程標示]
+txt.interval=. Interval=
+; 請選取物件：  [里程標示]
+prm.selectAnObject=Select an object:
+; 請依序選取物件：  [里程標示]
+prm.selectTheObjectsInOrder=Select the objects in order:
+; 選擇要更新數據的圖塊：   [里程標示]
+prm.selectTheBlockToUpdate=Select the block to update:\s
+; 複製到:   [里程標示]
+prm.copyTo=Copy to:\s
+; 旋轉角:   [里程標示]
+prm.rotationAngle=Rotation angle:\s
+; 間距:   [里程標示]
+prm.interval3=Interval:\s
+; 開始位置:   [里程標示]
+prm.startPosition=Start position:\s
+; 結束位置:   [里程標示]
+prm.endPosition=End position:\s
+; 建議以安裝程式重新安裝線形工具。  [里程標示]
+msg.reinstallingTheAlignmentToolsWith=Reinstalling the alignment tools with the installer is recommended.
+; 樣式一  [里程標示]
+lst.style1=Style 1
+; 樣式二  [里程標示]
+lst.style2=Style 2
+; 樣式三  [里程標示]
+lst.style3=Style 3
+; 樣式四  [里程標示]
+lst.style4=Style 4
+; 樣式五  [里程標示]
+lst.style5=Style 5
+; 樣式六  [里程標示]
+lst.style6=Style 6
+; 機廠一  [里程標示]
+lst.depot1=Depot 1
+; 機廠二  [里程標示]
+lst.depot2=Depot 2
+; 機廠三  [里程標示]
+lst.depot3=Depot 3
+; 機廠四  [里程標示]
+lst.depot4=Depot 4
+; 機廠五  [里程標示]
+lst.depot5=Depot 5
+; 機廠六  [里程標示]
+lst.depot6=Depot 6
+; PC枕  [里程標示]
+lst.sleeperPC=PC sleeper
+; 木枕  [里程標示]
+lst.sleeperWood=Timber sleeper
+
+[forms]
+; Captions / tips of the UserForms (Tools\DumpFormCaptions.bas writes Lang\_captured_forms.lng)
+; key: frm.<FormName>.<ControlName>.Caption | .ControlTipText | frm.<FormName>.Caption
+; ---- frmChainageMark
+frm.frmChainageMark.Caption=Chainage Mark
+frm.frmChainageMark.CommandButton3.Caption=Chainage Mark
+frm.frmChainageMark.CommandButton4.Caption=Alignment Mark
+frm.frmChainageMark.TextBox5.ControlTipText=Plot scale
+frm.frmChainageMark.CommandButton5.Caption=Back
+frm.frmChainageMark.CheckBox1.Caption=Suppress line
+frm.frmChainageMark.CommandButton6.Caption=Go to
+frm.frmChainageMark.TextBox6.ControlTipText=Prefix
+frm.frmChainageMark.TextBox7.ControlTipText=Text height
+frm.frmChainageMark.Frame1.Caption=Custom chainage
+frm.frmChainageMark.CommandButton7.Caption=Mark
+frm.frmChainageMark.TextBox8.ControlTipText=Chainage
+frm.frmChainageMark.TextBox9.ControlTipText=Offset distance
+frm.frmChainageMark.CommandButton8.Caption=Continuous input
+frm.frmChainageMark.CommandButton9.Caption=Draw sleepers
+frm.frmChainageMark.CheckBox2.Caption=Skip first
+frm.frmChainageMark.CheckBox3.Caption=Skip last
+frm.frmChainageMark.CheckBox4.Caption=Distribute evenly
+frm.frmChainageMark.TextBox10.ControlTipText=Number of sleepers
+frm.frmChainageMark.TextBox11.ControlTipText=Spacing
+frm.frmChainageMark.Frame2.Caption=Sleeper layout
+frm.frmChainageMark.CommandButton14.Caption=Mark 50 m
+frm.frmChainageMark.CommandButton16.Caption=Mark PVI
+frm.frmChainageMark.Frame3.Caption=Insert blocks along alignment
+frm.frmChainageMark.CommandButton17.Caption=Insert
+frm.frmChainageMark.CommandButton18.Caption=Edit part list
+frm.frmChainageMark.CommandButton19.Caption=Rotate along alignment
+frm.frmChainageMark.CommandButton20.Caption=Insert blocks along alignment
+frm.frmChainageMark.OptionButton1.Caption=Use station chainage
+frm.frmChainageMark.OptionButton2.Caption=Use continuous chainage
+frm.frmChainageMark.CommandButton21.Caption=Update block data
+frm.frmChainageMark.CommandButton22.Caption=Collect blocks
+frm.frmChainageMark.CommandButton24.Caption=Split sheets
+; ---- UserForm2
+frm.UserForm2.Caption=Alignment Data Export
+frm.UserForm2.CommandButton1.Caption=Export
+frm.UserForm2.Frame1.Caption=Vertical alignment
+frm.UserForm2.Frame2.Caption=Horizontal alignment
+frm.UserForm2.CommandButton2.Caption=Export
+frm.UserForm2.CommandButton3.Caption=Mark
+frm.UserForm2.CommandButton4.Caption=Compare & export
+; ---- drawingNumber
+frm.drawingNumber.Caption=Drawing No.
+frm.drawingNumber.Label1.Caption=Package No.
+frm.drawingNumber.Label2.Caption=Package No.
+frm.drawingNumber.Label4.Caption=Drawing no. prefix
+frm.drawingNumber.Label5.Caption=Start drawing no.
+frm.drawingNumber.Label6.Caption=End drawing no.
+frm.drawingNumber.Label7.Caption=Drawn
+frm.drawingNumber.Label8.Caption=Designed
+frm.drawingNumber.Label9.Caption=Checked
+frm.drawingNumber.Label10.Caption=Approved
+frm.drawingNumber.Label11.Caption=Scale
+frm.drawingNumber.Label12.Caption=Date
+frm.drawingNumber.Label13.Caption=Print date
+frm.drawingNumber.Label14.Caption=Start chainage
+frm.drawingNumber.Label15.Caption=Increment
+frm.drawingNumber.CommandButton1.Caption=Set
+frm.drawingNumber.CommandButton2.Caption=Set
+frm.drawingNumber.CommandButton3.Caption=Set
+frm.drawingNumber.CommandButton4.Caption=Set
+frm.drawingNumber.CommandButton5.Caption=Set
+frm.drawingNumber.CommandButton6.Caption=Set
+frm.drawingNumber.CommandButton7.Caption=Set
+frm.drawingNumber.CommandButton8.Caption=Set
+frm.drawingNumber.CommandButton9.Caption=Set
+frm.drawingNumber.CommandButton10.Caption=Set
+frm.drawingNumber.Frame1.Caption=Drawing No.
+frm.drawingNumber.Frame2.Caption=Chainage range (secondary title)
+frm.drawingNumber.Label16.Caption=Chinese title
+frm.drawingNumber.Label17.Caption=English title
+frm.drawingNumber.Label18.Caption=Start sheet no.
+frm.drawingNumber.Label19.Caption=Total sheets
+frm.drawingNumber.CommandButton11.Caption=Set
+frm.drawingNumber.Frame3.Caption=Main title
+frm.drawingNumber.CommandButton12.Caption=Set
+frm.drawingNumber.Label20.Caption=Revision
+; ---- CutFrame
+frm.CutFrame.Caption=Cut Frame 1.0
+frm.CutFrame.CommandButton1.Caption=Cut Frame
+; ---- CreateAlignmentCurve
+frm.CreateAlignmentCurve.Label2.Caption=End radius
+frm.CreateAlignmentCurve.CommandButton1.Caption=Draw
+frm.CreateAlignmentCurve.Label3.Caption=Total curve length
+frm.CreateAlignmentCurve.Label4.Caption=End arc length
+frm.CreateAlignmentCurve.Label6.Caption=Curve radius
+frm.CreateAlignmentCurve.CommandButton2.Caption=Draw
+frm.CreateAlignmentCurve.Frame1.Caption=Transition curve
+frm.CreateAlignmentCurve.Frame2.Caption=Curve
+frm.CreateAlignmentCurve.Frame3.Caption=Tangent
+frm.CreateAlignmentCurve.Label7.Caption=Tangent length
+frm.CreateAlignmentCurve.CommandButton3.Caption=Draw
+frm.CreateAlignmentCurve.Label8.Caption=Curve length
+frm.CreateAlignmentCurve.CheckBox1.Caption=Reverse azimuth
+; ---- ReverseCurve
+frm.ReverseCurve.Caption=Reverse Curve
+frm.ReverseCurve.TextBox1.ControlTipText=Entry spiral length
+frm.ReverseCurve.TextBox2.ControlTipText=Exit spiral length
+frm.ReverseCurve.TextBox3.ControlTipText=Curve radius
+frm.ReverseCurve.Label1.Caption=Entry spiral length:
+frm.ReverseCurve.Label1.ControlTipText=Entry spiral length
+frm.ReverseCurve.Label5.Caption=Curve radius:
+frm.ReverseCurve.Label5.ControlTipText=Curve radius
+frm.ReverseCurve.Label6.Caption=Exit spiral length:
+frm.ReverseCurve.Label6.ControlTipText=Exit spiral length
+frm.ReverseCurve.Label7.Caption=Unit: m
+frm.ReverseCurve.ComboBox1.ControlTipText=Spiral type
+frm.ReverseCurve.ComboBox2.ControlTipText=Spiral type
+frm.ReverseCurve.Label8.Caption=Spiral type
+frm.ReverseCurve.CommandButton1.Caption=Apply
+frm.ReverseCurve.Frame1.Caption=Step
+frm.ReverseCurve.Label9.ControlTipText=Exit spiral length
+frm.ReverseCurve.Label10.ControlTipText=Exit spiral length
+frm.ReverseCurve.Label11.ControlTipText=Exit spiral length
+frm.ReverseCurve.TextBox4.ControlTipText=Curve radius
+frm.ReverseCurve.Label12.ControlTipText=Exit spiral length
+frm.ReverseCurve.TextBox5.ControlTipText=Entry spiral length
+frm.ReverseCurve.Label13.Caption=Entry spiral length:
+frm.ReverseCurve.Label13.ControlTipText=Entry spiral length
+frm.ReverseCurve.Label14.Caption=Exit spiral length:
+frm.ReverseCurve.Label14.ControlTipText=Exit spiral length
+frm.ReverseCurve.TextBox6.ControlTipText=Exit spiral length
+frm.ReverseCurve.Label15.Caption=Curve radius:
+frm.ReverseCurve.Label15.ControlTipText=Curve radius
+frm.ReverseCurve.TextBox7.ControlTipText=Curve radius
+frm.ReverseCurve.ComboBox3.ControlTipText=Spiral type
+frm.ReverseCurve.ComboBox4.ControlTipText=Spiral type
+frm.ReverseCurve.TextBox8.ControlTipText=Curve radius
+frm.ReverseCurve.Label19.ControlTipText=Exit spiral length
+frm.ReverseCurve.Label16.ControlTipText=Exit spiral length
+frm.ReverseCurve.Label17.ControlTipText=Exit spiral length
+frm.ReverseCurve.Label18.ControlTipText=Exit spiral length
+frm.ReverseCurve.Label20.ControlTipText=Exit spiral length
+frm.ReverseCurve.Label21.Caption=Mid-line offset:
+frm.ReverseCurve.Label21.ControlTipText=Mid-line offset
+; ---- ModifyMainlineDwg
+frm.ModifyMainlineDwg.Caption=Modify HSR Mainline Drawing
+frm.ModifyMainlineDwg.Frame1.Caption=Print
+frm.ModifyMainlineDwg.Label1.Caption=Start from file no.
+frm.ModifyMainlineDwg.CommandButton10.Caption=Start modifying
+frm.ModifyMainlineDwg.Label2.Caption=
+frm.ModifyMainlineDwg.CommandButton3.Caption=Clear all
+frm.ModifyMainlineDwg.CommandButton2.Caption=Clear
+frm.ModifyMainlineDwg.CommandButton12.Caption=Save list
+frm.ModifyMainlineDwg.CommandButton8.Caption=Load list
+frm.ModifyMainlineDwg.CommandButton1.Caption=Add files
+frm.ModifyMainlineDwg.CommandButton13.Caption=Modify this drawing
+frm.ModifyMainlineDwg.CommandButton14.Caption=Modify this drawing (v)
+frm.ModifyMainlineDwg.CommandButton15.Caption=DU463-465 (single)
+frm.ModifyMainlineDwg.CommandButton16.Caption=DU463-465 (multi)
+frm.ModifyMainlineDwg.CommandButton17.Caption=DU480-488 (single)
+frm.ModifyMainlineDwg.CommandButton18.Caption=DU480-488 (multi)
+; ---- CreatePlanProfile
+frm.CreatePlanProfile.Label1.Caption=Horizontal alignment file
+frm.CreatePlanProfile.Label2.Caption=Vertical alignment file
+frm.CreatePlanProfile.Label3.Caption=Start chainage
+frm.CreatePlanProfile.Label4.Caption=Length per sheet
+frm.CreatePlanProfile.Label5.Caption=Pages
+frm.CreatePlanProfile.CommandButton3.Caption=Start drawing
+frm.CreatePlanProfile.Label6.Caption=Profile vertical exaggeration
+frm.CreatePlanProfile.Label7.Caption=Paper space 1 unit =
+frm.CreatePlanProfile.CommandButton4.Caption=Schematic
+; ---- AdjustLineAngle
+frm.AdjustLineAngle.Caption=Adjust Line Azimuth
+frm.AdjustLineAngle.Frame1.Caption=Step
+frm.AdjustLineAngle.CommandButton4.Caption=Select line
+frm.AdjustLineAngle.Label1.Caption=Azimuth:
+; ---- CurveDataInput
+frm.CurveDataInput.Caption=Enter Curve Data
+frm.CurveDataInput.TextBox1.ControlTipText=Entry spiral length
+frm.CurveDataInput.TextBox2.ControlTipText=Exit spiral length
+frm.CurveDataInput.TextBox3.ControlTipText=Curve radius
+frm.CurveDataInput.Label1.Caption=Entry spiral length:
+frm.CurveDataInput.Label1.ControlTipText=Entry spiral length
+frm.CurveDataInput.Label5.Caption=Curve radius:
+frm.CurveDataInput.Label5.ControlTipText=Curve radius
+frm.CurveDataInput.Label6.Caption=Exit spiral length:
+frm.CurveDataInput.Label6.ControlTipText=Exit spiral length
+frm.CurveDataInput.Label7.Caption=Unit: m
+frm.CurveDataInput.ComboBox1.ControlTipText=Spiral type
+frm.CurveDataInput.ComboBox2.ControlTipText=Spiral type
+frm.CurveDataInput.Label8.Caption=Spiral type
+frm.CurveDataInput.CommandButton1.Caption=Apply
+frm.CurveDataInput.Frame1.Caption=Step
+frm.CurveDataInput.Label9.ControlTipText=Exit spiral length
+frm.CurveDataInput.Label10.ControlTipText=Exit spiral length
+frm.CurveDataInput.Label11.ControlTipText=Exit spiral length
+frm.CurveDataInput.TextBox4.ControlTipText=Curve radius
+frm.CurveDataInput.Label12.ControlTipText=Exit spiral length
+frm.CurveDataInput.CommandButton8.Caption=Test
+; ---- DwgCheckForm
+frm.DwgCheckForm.Caption=Drawing Check
+frm.DwgCheckForm.CommandButton1.Caption=Add files
+frm.DwgCheckForm.CommandButton2.Caption=Clear
+frm.DwgCheckForm.CommandButton3.Caption=Clear all
+frm.DwgCheckForm.CommandButton4.Caption=Start check
+frm.DwgCheckForm.CommandButton5.Caption=Delete layer-0 entities
+frm.DwgCheckForm.CommandButton8.Caption=Load list
+frm.DwgCheckForm.CommandButton9.Caption=File version
+frm.DwgCheckForm.CommandButton10.Caption=Start printing
+frm.DwgCheckForm.Label1.Caption=Start from file no.
+frm.DwgCheckForm.Label2.Caption=
+frm.DwgCheckForm.Frame1.Caption=Print
+frm.DwgCheckForm.CommandButton12.Caption=Save list
+frm.DwgCheckForm.Frame2.Caption=Layer name conversion
+frm.DwgCheckForm.CommandButton16.Caption=Export layer names
+frm.DwgCheckForm.CommandButton17.Caption=Rename layers in this drawing
+frm.DwgCheckForm.CommandButton18.Caption=Batch rename layers
+frm.DwgCheckForm.CommandButton19.Caption=Change to A2
+frm.DwgCheckForm.CommandButton23.Caption=Replace text
+frm.DwgCheckForm.CommandButton24.Caption=Replace blocks
+frm.DwgCheckForm.CommandButton25.Caption=Ansaldo drawing no. +1
+frm.DwgCheckForm.CommandButton26.Caption=All drawing nos. +1 (new)
+frm.DwgCheckForm.Frame3.Caption=CF611 drawing no.
+frm.DwgCheckForm.CommandButton27.Caption=All drawing nos. +1
+frm.DwgCheckForm.CommandButton28.Caption=List Xrefs
+frm.DwgCheckForm.CommandButton29.Caption=Create layouts
+frm.DwgCheckForm.CommandButton30.Caption=Delete layouts
+frm.DwgCheckForm.CommandButton32.Caption=Senyeh drawing no. +1
+frm.DwgCheckForm.CommandButton33.Caption=Split layouts into files
+frm.DwgCheckForm.Frame4.Caption=Modifier
+frm.DwgCheckForm.Frame4.ControlTipText=Please open the file Program\\Modifier.xlsx first.
+frm.DwgCheckForm.CommandButton34.Caption=Start
+frm.DwgCheckForm.CommandButton35.Caption=*.dwg list
+frm.DwgCheckForm.CommandButton35.ControlTipText=List *.dwg
+frm.DwgCheckForm.Label4.Caption=Folder:
+frm.DwgCheckForm.TextBox3.ControlTipText=File name prefix
+frm.DwgCheckForm.CheckBox1.Caption=Save before closing drawing
+; ---- UserForm5
+frm.UserForm5.CommandButton1.Caption=Add files
+frm.UserForm5.CommandButton2.Caption=Start printing
+; ---- SpaceEditor
+frm.SpaceEditor.Caption=Base-plate Spacing Editor

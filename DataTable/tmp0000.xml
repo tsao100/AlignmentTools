@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<LandXML xmlns="http://www.landxml.org/schema/LandXML-1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.landxml.org/schema/LandXML-1.2 http://www.landxml.org/schema/LandXML-1.2/LandXML-1.2.xsd" date="2014-12-03" time="16:59:10" version="1.2" language="English" readOnly="false">
+	<Units>
+		<Metric areaUnit="squareMeter" linearUnit="meter" volumeUnit="cubicMeter" temperatureUnit="celsius" pressureUnit="milliBars" diameterUnit="millimeter" angularUnit="decimal degrees" directionUnit="decimal degrees"/>
+	</Units>
+	<Project name="Drawing1.dwg"/>
+	<Application name="AutoCAD Civil 3D" desc="Civil 3D" manufacturer="Autodesk, Inc." version="2014" manufacturerURL="www.autodesk.com/civil" timeStamp="2014-12-03T16:59:10"/>
+	<Alignments name="">
+		<Alignment name="MIXEH.ALD" length="531.749752639668" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="12.913014650699" length="112.354554792494">
+					<Start>2768546.8532610601 290047.29946050298</Start>
+					<End>2768571.9613048499 290156.812620076</End>
+				</Line>
+				<Spiral length="55." radiusEnd="400." radiusStart="INF" rot="ccw" spiType="sineHalfWave" theta="3.931215979199" totalY="1.123419967983" totalX="54.9764278395" tanLong="38.628767402001" tanShort="16.386215981862">
+					<Start>2768571.9613048499 290156.812620076</Start>
+					<PI>2768580.5937344409 290194.46448364685</PI>
+					<End>2768585.3419802538 290210.14766686654</End>
+				</Spiral>
+				<Curve rot="ccw" chord="179.348222440719" crvType="arc" delta="25.909948435466" dirEnd="42.75417906536" dirStart="16.844230629894" external="10.447303499642" length="180.885563688338" midOrd="10.181383491195" radius="400.000000000003" tangent="92.016242860309">
+					<Start>2768585.3419802538 290210.14766686654</Start>
+					<Center>2768968.1804156103 290094.23937374743</Center>
+					<End>2768674.4712168872 290365.78109537665</End>
+					<PI>2768612.0055943769 290298.2160529765</PI>
+				</Curve>
+				<Spiral length="55." radiusEnd="INF" radiusStart="400." rot="ccw" spiType="clothoid" theta="3.939084841524" totalY="1.259991199361" totalX="54.974009594156" tanLong="36.675748777165" tanShort="18.341590082353">
+					<Start>2768674.4712168872 290365.78109537653</Start>
+					<PI>2768686.9224842577 290379.24882969219</PI>
+					<End>2768713.6111377492 290404.40486919013</End>
+				</Spiral>
+				<Line dir="46.693263906762" length="128.509634158836">
+					<Start>2768713.6111377492 290404.40486919013</Start>
+					<End>2768807.1265862584 290492.55012976466</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="MIXEH.ALD">
+				<ProfAlign name="Vertical1">
+					<PVI>0. 100.</PVI>
+					<ParaCurve length="20.">170. 99.</ParaCurve>
+					<PVI>560.000000000021 101.</PVI>
+				</ProfAlign>
+			</Profile>
+		</Alignment>
+	</Alignments>
+</LandXML>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+	<Document>
+		<name>DEMU</name>
+		<open>1</open>
+		<Placemark>
+			<name>BORDH.ALD
+			</name><styleUrl>#msn_ylw-pushpin0310
+			</styleUrl><LineString>
+			<tessellate>1
+			</tessellate><coordinates> 120.192637961226000,23.033501776289400,0 120.272562981407000,23.033889459200700,0 120.272959231939000,22.959915621615300,0 120.193077737682000,22.959529323187200,0 120.192637961226000,23.033501776289400,0
+			</coordinates></LineString></Placemark></Document>
+</kml>

@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LandXML xmlns="http://www.landxml.org/schema/LandXML-1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.landxml.org/schema/LandXML-1.2 http://www.landxml.org/schema/LandXML-1.2/LandXML-1.2.xsd" date="2014-11-18" time="21:51:34" version="1.2" language="English" readOnly="false">
+	<Units>
+		<Metric areaUnit="squareMeter" linearUnit="meter" volumeUnit="cubicMeter" temperatureUnit="celsius" pressureUnit="milliBars" diameterUnit="millimeter" angularUnit="decimal degrees" directionUnit="decimal degrees"></Metric>
+	</Units>
+	<Project name="Drawing1.dwg"></Project>
+	<Application name="AutoCAD Civil 3D" desc="Civil 3D" manufacturer="Autodesk, Inc." version="2014" manufacturerURL="www.autodesk.com/civil" timeStamp="2014-11-18T21:51:34"></Application>
+	<Alignments>
+		<Alignment name="DT01H.ALD" desc="" staStart="0" length="583.0056">
+			<BackGround>
+				<ID></ID>
+				<NickName1></NickName1>
+				<NickName2></NickName2>
+				<BeforeAlignment></BeforeAlignment>
+				<AfterAlignment></AfterAlignment>
+				<StartTurnoutNo></StartTurnoutNo>
+				<EndTurnoutNo></EndTurnoutNo>
+				<IntersectAlignment></IntersectAlignment>
+				<StartContinuousChainage></StartContinuousChainage>
+			</BackGround>
+			<CoordGeom>
+				<Curve rot="ccw" chord="29.3077699812138" crvType="arc" delta="5.59960056562349" dirStart="318.538013055556" dirEnd="324.137613055556" length="29.31944" radius="300">
+					<Start>2764119.35987123 303310.49734316</Start>
+					<Center>2763894.5413192800 303111.8604415050</Center>
+					<End>2764101.05050237 303333.382106502</End>
+					<PI>2764109.6456010200 303321.4920180850</PI>
+					<CurveNo></CurveNo>
+					<AppliedCant></AppliedCant>
+					<SpeedLimit></SpeedLimit>
+					<GaugeWidening></GaugeWidening>
+				</Curve>
+				<Line dir="324.137613055556" length="53.95029">
+					<Start>2764101.05050237 303333.382106502</Start>
+					<End>2764069.44423692 303377.104849486</End>
+				</Line>
+				<Spiral length="15" radiusEnd="550" radiusStart="INF" rot="cw" spiType="clothoid">
+					<Start>2764069.44423692 303377.104849486</Start>
+					<PI>2764063.5857764800 303385.2091907410</PI>
+					<End>2764060.60153777 303389.221076327</End>
+				</Spiral>
+				<Curve rot="cw" chord="13.5895150301123" crvType="arc" delta="1.41571204031574" dirStart="323.356306944444" dirEnd="321.940594722222" length="13.58986" radius="550">
+					<Start>2764060.60153777 303389.221076327</Start>
+					<Center>2764501.9009502000 303717.4813824690</Center>
+					<End>2764052.35672675 303400.023761641</End>
+					<PI>2764056.5458663000 303394.6733512520</PI>
+					<CurveNo></CurveNo>
+					<AppliedCant></AppliedCant>
+					<SpeedLimit></SpeedLimit>
+					<GaugeWidening></GaugeWidening>
+				</Curve>
+				<Spiral length="15" radiusEnd="INF" radiusStart="550" rot="cw" spiType="clothoid">
+					<Start>2764052.35672675 303400.023761641</Start>
+					<PI>2764049.2742809900 303403.9606917930</PI>
+					<End>2764043.00264614 303411.749692605</End>
+				</Spiral>
+				<Line dir="321.159288611111" length="15.0053">
+					<Start>2764043.00264614 303411.749692605</Start>
+					<End>2764033.59195971 303423.437210465</End>
+				</Line>
+				<Spiral length="24.99999" radiusEnd="235" radiusStart="INF" rot="ccw" spiType="clothoid">
+					<Start>2764033.59195971 303423.437210465</Start>
+					<PI>2764023.1377869700 303436.4206768070</PI>
+					<End>2764018.2626441 303443.181954227</End>
+				</Spiral>
+				<Curve rot="ccw" chord="143.348449357406" crvType="arc" delta="35.5159299705378" dirStart="324.206936388889" dirEnd="359.722866388889" length="145.66943" radius="235">
+					<Start>2764018.2626441 303443.181954227</Start>
+					<Center>2763827.6460061300 303305.7399761860</Center>
+					<End>2763973.88203103 303579.487270032</End>
+					<PI>2763974.2460548000 303504.2280362630</PI>
+					<CurveNo></CurveNo>
+					<AppliedCant></AppliedCant>
+					<SpeedLimit></SpeedLimit>
+					<GaugeWidening></GaugeWidening>
+				</Curve>
+				<Spiral length="24.99999" radiusEnd="INF" radiusStart="235" rot="ccw" spiType="clothoid">
+					<Start>2763973.88203103 303579.487270032</Start>
+					<PI>2763973.8417129000 303587.8227458500</PI>
+					<End>2763974.64742883 303604.472405591</End>
+				</Spiral>
+				<Line dir="2.77051527777778" length="29.42809">
+					<Start>2763974.64742883 303604.472405591</Start>
+					<End>2763976.06985792 303633.866094404</End>
+				</Line>
+				<Curve rot="ccw" chord="164.903095190602" crvType="arc" delta="135.767499738677" dirStart="2.77051527777778" dirEnd="138.538013055556" length="210.8935" radius="89">
+					<Start>2763976.06985792 303633.866094404</Start>
+					<Center>2763887.1738861500 303638.1679781330</Center>
+					<End>2764131.6620001 303688.493158166</End>
+					<PI>2763986.6555056500 303852.6124624570</PI>
+					<CurveNo></CurveNo>
+					<AppliedCant></AppliedCant>
+					<SpeedLimit></SpeedLimit>
+					<GaugeWidening></GaugeWidening>
+				</Curve>
+				<Line dir="138.538013055556" length="5.14971">
+					<Start>2764131.6620001 303688.493158166</Start>
+					<End>2764135.07174031 303684.633991781</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="DT01H.ALD">
+				<ProfAlign name="Vertical1">
+					<PVI>0 127.8</PVI>
+					<ParaCurve length="62">174 127.8</ParaCurve>
+					<ParaCurve length="62">555.877 116</ParaCurve>
+					<PVI>631.793 116</PVI>
+				</ProfAlign>
+			</Profile>
+		</Alignment>
+	<Alignment name="DT02H.ALD" desc="" staStart="0" length="506.70277">
+			<BackGround>
+				<ID></ID>
+				<NickName1></NickName1>
+				<NickName2></NickName2>
+				<BeforeAlignment></BeforeAlignment>
+				<AfterAlignment></AfterAlignment>
+				<StartTurnoutNo></StartTurnoutNo>
+				<EndTurnoutNo></EndTurnoutNo>
+				<IntersectAlignment></IntersectAlignment>
+				<StartContinuousChainage></StartContinuousChainage>
+			</BackGround>
+			<CoordGeom>
+				<Curve rot="ccw" chord="29.3077699085375" crvType="arc" delta="5.59960056562349" dirStart="318.538013055556" dirEnd="324.137613055556" length="29.31944" radius="300">
+					<Start>2764058.35701439 303379.540777634</Start>
+					<Center>2763833.5384624400 303180.9038759790</Center>
+					<End>2764040.04764553 303402.425540883</End>
+					<PI>2764048.6427438100 303390.5354529780</PI>
+					<CurveNo></CurveNo>
+					<AppliedCant></AppliedCant>
+					<SpeedLimit></SpeedLimit>
+					<GaugeWidening></GaugeWidening>
+				</Curve>
+				<Line dir="324.137613055556" length="33.20555">
+					<Start>2764040.04764553 303402.425540883</Start>
+					<End>2764020.59449042 303429.336195746</End>
+				</Line>
+				<Spiral length="24.99994" radiusEnd="235" radiusStart="INF" rot="ccw" spiType="clothoid">
+					<Start>2764020.59449042 303429.336195746</Start>
+					<PI>2764010.8290323400 303442.8453088750</PI>
+					<End>2764006.31178093 303449.850752581</End>
+				</Spiral>
+				<Curve rot="ccw" chord="131.668998844773" crvType="arc" delta="32.5379342870389" dirStart="327.185260833333" dirEnd="359.723194166667" length="133.45511" radius="235">
+					<Start>2764006.31178093 303449.850752581</Start>
+					<Center>2763808.8113835500 303322.4985125690</Center>
+					<End>2763968.81492068 303576.067671923</End>
+					<PI>2763969.1462444500 303507.4878088450</PI>
+					<CurveNo></CurveNo>
+					<AppliedCant></AppliedCant>
+					<SpeedLimit></SpeedLimit>
+					<GaugeWidening></GaugeWidening>
+				</Curve>
+				<Spiral length="24.99994" radiusEnd="INF" radiusStart="235" rot="ccw" spiType="clothoid">
+					<Start>2763968.81492068 303576.067671923</Start>
+					<PI>2763968.7746502300 303584.4031499080</PI>
+					<End>2763969.58046107 303601.052803113</End>
+				</Spiral>
+				<Line dir="2.77084222222221" length="32.98188">
+					<Start>2763969.58046107 303601.052803113</Start>
+					<End>2763971.17485341 303633.996118219</End>
+				</Line>
+				<Curve rot="ccw" chord="174.167112064617" crvType="arc" delta="135.767170935142" dirStart="2.77084222222221" dirEnd="138.538013055556" length="222.74091" radius="94">
+					<Start>2763971.17485341 303633.996118219</Start>
+					<Center>2763877.2847518500 303638.5402165700</Center>
+					<End>2764135.50810113 303691.691582675</End>
+					<PI>2763982.3564273400 303865.0296545250</PI>
+					<CurveNo></CurveNo>
+					<AppliedCant></AppliedCant>
+					<SpeedLimit></SpeedLimit>
+					<GaugeWidening></GaugeWidening>
+				</Curve>
+				<Line dir="138.538013055556" length="5">
+					<Start>2764135.50810113 303691.691582675</Start>
+					<End>2764138.81871617 303687.944606815</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="DT02H.ALD">
+				<ProfAlign name="Vertical1">
+					<PVI>0 127.8</PVI>
+					<ParaCurve length="62">99.3 127.8</ParaCurve>
+					<ParaCurve length="60">494.494 116</ParaCurve>
+					<PVI>572.468 116</PVI>
+				</ProfAlign>
+			</Profile>
+		</Alignment></Alignments>
+</LandXML>

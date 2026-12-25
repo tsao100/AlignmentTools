@@ -1,0 +1,52 @@
+D:\Git\acLibCS\ALToolBar\bin\Debug\ALToolBar.dll
+D:\Git\acLibCS\Rebars\bin\Debug\Rebars.dll
+D:\Git\acLibCS\PartialCUI\bin\Debug\PartialCUI.dll
+D:\Git\SimpleToggleButton\bin\x64\Debug\SimpleToggleButton.dll
+#Put the filepath string in the fisrt line to enable the netload operation. First line blank to disable the netload operation. 
+
+我有一套軌道或鐵路工程自訂的AutoCAD工具，請為每一png檔選用紅、綠、藍、橙、黃、棕、紫、白等多種顏色，為以下的指令產生16x16及32x32的透明背景png檔，用來做為自訂的AutoCAD工具列圖示，圖示以線條、幾何圖形呈現，與該指令的功能相關，工具的指令及功能列出如下，png檔名的命名如指令為ChMark時 --> ChMark_16.png, ChMark_32.png：
+ 1. ChMark: 沿著軌道中心線標示里程。
+ 2. ExchangeSide: 互相交換圖塊內屬性標籤的屬性值。
+ 3. CalStrLen: 統計選集中所有線段的總長度。
+ 4. ChangeLineColor: 選集中線、弧、聚合線段指定為紅、藍、綠色。
+ 5. TryIt: 測試.Net組件。
+ 6. DwgNo: 批量的圖號修改工具。
+ 8. ListAlignment: 開啟線形資料輸出對話視窗。
+ 9. GetAtt: 讀取圖塊中之屬性值存至co.txt。
+10. LoadArx: ARX App reLOAD。
+11. unLoadArx: ARX App unLOAD。
+12. SelectArx: ARX Select。
+13. ReplaceBlock: 將ModelSpace的圖塊換到PaperSpace。
+14. DwgCheck: 開啟圖檔檢查對話視窗。
+15. ThisDwgCheck: 台灣高鐵案的圖檔檢查。
+16. CheckLayer: 檢視單一圖層的內容(台灣高鐵案)。
+17. ExtractALD: 讀取線形至ALD資料檔。
+18. DesignAnAlignment: 以IP法繪製線形。
+19. DesignAnReverse: 以IP法繪製反向曲線。
+20. DesignAnAlignmentByTL: 以曲線長度等參數繪製線形。
+21. FixByLayer: 將圖元的ByLayer部分修改為定值。
+22. ModifyMLDwg: 開啟修改高鐵主線圖對話視窗。
+23. ReSetupTools: 重新安裝工具列。
+24. BAT: 沿著線形佈設導電軌支架。
+25. TRC: 導電軌組件數量計算。
+26. SetPlinth: 沿著線形佈設Plinth混凝土版及基鈑。
+27. SetFST: 沿著線形佈設浮動式床版及基鈑。
+27. putCWR: 給定起點、長度沿著線形佈設長焊鋼軌。
+28. putCWR2: 給定起終點沿著線形佈設長焊鋼軌。
+29. blockcount: 用於計算圖塊數量並輸出。
+30. blockcountsettings: 用於設定輸出模式。
+31. Copylayout: 用於複製配置。
+32. DeleteLayouts: 刪除所有跟檔名不同名稱的配置。
+33. FSTCrossSection: 根據選定的位置繪製FST斷面或版邊線。
+34. hblock: 將模型內建立的圖框選取後以兩個為一組按照順序生成配置。
+35. newucs: 將圖框轉正。
+36. numcopyPlus: 複製文字後尾數自動+1
+37. Manual-setplinth 手動佈設Plinth。
+38. MarkRailLen: 標示鋼軌長度。
+39. OneLayoutOneDwg: 一配置存成一個檔。
+40. Set-Plinth-Principle: 設定Plinth佈設原則。
+41. ThirdRailReCount: 從EXCEL已有的選點資料重算導電軌組件數量。
+42. resetcellname: 重置cellname的值，將決定輸出至EXCEL的起始格。
+43. setblockNameMap: 用於設定圖塊名稱對應的轉換表。
+44. SaveLayouts: 將所有配置另存新檔，檔名同配置名稱。
+45. AtEqual: 取得基鈑的里程位置並做成list，然後再將這個list使用AtEqual處理。

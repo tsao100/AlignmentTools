@@ -1,0 +1,16 @@
+[OPTIONS]
+Compatibility=1.1 or later
+Compiled file=1.chm
+Contents file=D:\AlignmentTools\Program\ACADTOOLBAR\toc.hhc
+Default topic=Welcome.htm
+Display compile progress=No
+Index file=D:\AlignmentTools\Program\ACADTOOLBAR\Index.hhk
+Language=0x404 繁體中文 (台灣)
+
+
+[FILES]
+Started.htm
+Welcome.htm
+
+[INFOTYPES]
+

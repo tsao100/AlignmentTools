@@ -1,0 +1,70 @@
+<?xml version="1.0"?>
+<LandXML xmlns="http://www.landxml.org/schema/LandXML-1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.landxml.org/schema/LandXML-1.2 http://www.landxml.org/schema/LandXML-1.2/LandXML-1.2.xsd" date="2014-11-28" time="10:08:06" version="1.2" language="English" readOnly="false">
+	<Units>
+		<Metric areaUnit="squareMeter" linearUnit="meter" volumeUnit="cubicMeter" temperatureUnit="celsius" pressureUnit="milliBars" diameterUnit="millimeter" angularUnit="decimal degrees" directionUnit="decimal degrees"></Metric>
+	</Units>
+	<Project name="Drawing1.dwg"></Project>
+	<Application name="AutoCAD Civil 3D" desc="Civil 3D" manufacturer="Autodesk, Inc." version="2014" manufacturerURL="www.autodesk.com/civil" timeStamp="2014-11-28T10:08:06"></Application>
+	<Alignments name="">
+		<Alignment name="X102H.ALD" length="497.938676888987" staStart="0.000000000114" desc="">
+			<CoordGeom>
+				<Curve rot="cw" chord="29.062134048845" crvType="arc" delta="5.552631398106" dirEnd="31.011990825742" dirStart="36.564622223848" external="0.352540299368" length="29.073509998555" midOrd="0.352126503424" radius="299.999999840961" tangent="14.548142980161">
+					<Start>2768654.4558171402 290447.11749373103</Start>
+					<Center>2768413.5001773629 290625.83621005376</Center>
+					<End>2768670.6180257499 290471.27097481198</End>
+					<PI>2768663.1225686059 290458.802350735</PI>
+				</Curve>
+				<Line dir="31.011990825446" length="39.304241232622">
+					<Start>2768670.6180257499 290471.27097481198</Start>
+					<End>2768690.8682567342 290504.95704795734</End>
+				</Line>
+				<Spiral length="55." radiusEnd="199.999999675545" radiusStart="INF" rot="cw" spiType="clothoid" theta="7.878169695829" totalY="2.517431134229" totalX="54.896106601379" tanLong="36.703044516545" tanShort="18.366408672852">
+					<Start>2768690.8682567342 290504.95704795734</Start>
+					<PI>2768709.7783057764 290536.41374075797</PI>
+					<End>2768716.9941005944 290553.30330181523</End>
+				</Spiral>
+				<Curve rot="cw" chord="10.621260034725" crvType="arc" delta="3.043124544431" dirEnd="20.090696585436" dirStart="23.133821129867" external="0.070544284243" length="10.622508552484" midOrd="0.070519410536" radius="199.999999675557" tangent="5.312503190333">
+					<Start>2768716.9941005944 290553.30330181518</Start>
+					<Center>2768533.0761520173 290631.8793036312</Center>
+					<End>2768720.9061600189 290563.17786285782</End>
+					<PI>2768719.0812768997 290558.1886252659</PI>
+				</Curve>
+				<Spiral length="55." radiusEnd="INF" radiusStart="199.999999675545" rot="cw" spiType="clothoid" theta="7.878169695829" totalY="2.517431134229" totalX="54.896106601379" tanLong="36.703044516545" tanShort="18.366408672852">
+					<Start>2768720.9061600189 290563.17786285788</Start>
+					<PI>2768727.215153717 290580.42667632509</PI>
+					<End>2768734.9792603026 290616.29911875329</End>
+				</Spiral>
+				<Line dir="12.212526889674" length="42.735340916433">
+					<Start>2768734.9792603026 290616.29911875329</Start>
+					<End>2768744.0194297549 290658.06734470936</End>
+				</Line>
+				<Spiral length="30." radiusEnd="199.999999996147" radiusStart="INF" rot="ccw" spiType="clothoid" theta="4.297183463564" totalY="0.749698714656" totalX="29.98312939396" tanLong="20.005896032128" tanShort="10.005360249347">
+					<Start>2768744.0194297549 290658.06734470936</Start>
+					<PI>2768748.2514467775 290677.62050067371</PI>
+					<End>2768751.0947484314 290687.21335579222</End>
+				</Spiral>
+				<Curve rot="ccw" chord="115.1771369078" crvType="arc" delta="33.469674000867" dirEnd="49.979384354413" dirStart="16.509710353546" external="8.845091530757" length="116.831202174935" midOrd="8.470480647565" radius="199.999999996715" tangent="60.135449249442">
+					<Start>2768751.0947484314 290687.21335579222</Start>
+					<Center>2768942.8490657979 290630.37778796692</Center>
+					<End>2768814.2364259586 290783.54041027493</End>
+					<PI>2768768.1839104542 290744.86951589491</PI>
+				</Curve>
+				<Spiral length="30." radiusEnd="INF" radiusStart="199.999999996147" rot="ccw" spiType="clothoid" theta="4.297183463564" totalY="0.749698714656" totalX="29.98312939396" tanLong="20.005896032128" tanShort="10.005360249347">
+					<Start>2768814.2364259586 290783.54041027499</Start>
+					<PI>2768821.8986620242 290789.97448924684</PI>
+					<End>2768838.1403448638 290801.65539736813</End>
+				</Spiral>
+				<Line dir="54.276567817265" length="11.406586794993">
+					<Start>2768838.1403448638 290801.65539736813</Start>
+					<End>2768847.4007231402 290808.31539860601</End>
+				</Line>
+				<Curve rot="cw" chord="77.746065570779" crvType="arc" delta="14.890273020064" dirEnd="39.386294797629" dirStart="54.276567817693" external="2.550686238339" length="77.965287218964" midOrd="2.529182402512" radius="300.000000010264" tangent="39.203542484605">
+					<Start>2768847.4007231402 290808.31539860601</Start>
+					<Center>2768672.2387393392 291051.86884127726</Center>
+					<End>2768904.1043531979 290861.5051443284</End>
+					<PI>2768879.2279155958 290831.20529951726</PI>
+				</Curve>
+			</CoordGeom>
+		</Alignment>
+	</Alignments>
+</LandXML>

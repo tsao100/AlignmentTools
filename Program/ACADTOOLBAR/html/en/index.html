@@ -1,0 +1,203 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Tools Help</title>
+    <style>
+        body { font-family: Arial, "Microsoft JhengHei", sans-serif; margin: 0; padding: 0; display: flex; height: 100vh; background-color: #ffffff; }
+        .sidebar { width: 250px; background-color: #f3f4f7; color: #2a57b5; padding: 20px; box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1); overflow-y: auto; }
+        .sidebar h2 { font-size: 1.2rem; margin-bottom: 20px; }
+        .sidebar a { display: block; margin: 5px 0; text-decoration: none; color: #2a57b5; font-weight: bold; padding-left: 10px; }
+        .sidebar a:hover { text-decoration: underline; }
+        .folder { cursor: pointer; font-weight: bold; padding-left: 5px; }
+        .folder::before { content: '\25B6'; display: inline-block; margin-right: 5px; transition: transform 0.2s ease; }
+        .folder.open::before { transform: rotate(90deg); }
+        .subfolder { margin-left: 20px; display: none; }
+        .subfolder a { font-weight: normal; }
+        .main-content { flex-grow: 1; padding: 20px; overflow-y: auto; background-color: #ffffff; color: #2a57b5; }
+        iframe { width: 100%; height: calc(100vh - 40px); border: none; }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>Track Tools Help</h2>
+        <a href="#" onclick="loadContent('Welcome.html')">Welcome to the Track Tools</a>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">1. Alignment</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('ChMark.html')">1. Chainage Mark</a>
+                <a href="#" onclick="loadContent('ListAlignment.html')">2. Alignment Data Export</a>
+                <a href="#" onclick="loadContent('CalStrLen.html')">3. Curve Length</a>
+                <a href="#" onclick="loadContent('ExtractALD.html')">4. Extract Alignment to ALD</a>
+                <a href="#" onclick="loadContent('DesignAnAlignment.html')">5. Draw Alignment by IP</a>
+                <a href="#" onclick="loadContent('DesignAnReverse.html')">6. Draw Reverse Curve by IP</a>
+                <a href="#" onclick="loadContent('DesignAnAlignmentByTL.html')">7. Draw Alignment by Length</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">2. Drawing tools</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('DwgNo.html')">1. Drawing No.</a>
+                <a href="#" onclick="loadContent('ExchangeSide.html')">2. Swap</a>
+                <a href="#" onclick="loadContent('ChangeLineColor.html')">3. Change Line Color</a>
+                <a href="#" onclick="loadContent('GetAtt.html')">4. Read Block Attributes</a>
+                <a href="#" onclick="loadContent('ReplaceBlock.html')">5. Replace</a>
+                <a href="#" onclick="loadContent('DwgCheck.html')">6. Drawing Check</a>
+                <a href="#" onclick="loadContent('ThisDwgCheck.html')">7. Check This Drawing</a>
+                <a href="#" onclick="loadContent('CheckLayer.html')">8. View Layer</a>
+                <a href="#" onclick="loadContent('FixByLayer.html')">9. FixByLayer</a>
+                <a href="#" onclick="loadContent('ModifyMLDwg.html')">10. Modify HSR Mainline Drawing</a>
+                <a href="#" onclick="loadContent('numcopyPlus.html')">11. Copy Text +1</a>
+                <a href="#" onclick="loadContent('joinc.html')">12. Join to Pline</a>
+                <a href="#" onclick="loadContent('VisualSS.html')">13. Visual Select</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">3. Third rail</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('ThirdRailReCount.html')">1. Re-count third-rail components (1–8)</a>
+                <a href="#" onclick="loadContent('ThirdRailCount.html')">2. Quantity Take-off</a>
+                <a href="#" onclick="loadContent('blockcount.html')">3. Block Count</a>
+                <a href="#" onclick="loadContent('blockcountsettings.html')">4. Count Settings</a>
+                <a href="#" onclick="loadContent('resetcellname.html')">5. Reset Start Cell</a>
+                <a href="#" onclick="loadContent('setblockNameMap.html')">6. Block Name Map</a>
+                <a href="#" onclick="loadContent('BlockAlongTrack.html')">7. Place Brackets</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">4. System &amp; development</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('TryIt.html')">1. Test</a>
+                <a href="#" onclick="loadContent('LoadArx.html')">2. ARXAppReLOAD</a>
+                <a href="#" onclick="loadContent('UnloadArx.html')">3. ARXUNLOAD</a>
+                <a href="#" onclick="loadContent('SelectArx.html')">4. ARX Select</a>
+                <a href="#" onclick="loadContent('ReLoadALToolBar.html')">5. Reinstall Toolbar</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">5. Track &amp; plinth</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('setplinth.html')">1. Place Plinth</a>
+                <a href="#" onclick="loadContent('Manual-setplinth.html')">2. Manual Plinth</a>
+                <a href="#" onclick="loadContent('Set-Plinth-Principle.html')">3. Plinth Rules</a>
+                <a href="#" onclick="loadContent('ALDBreak.html')">4. Break Pline</a>
+                <a href="#" onclick="loadContent('PL2ALD.html')">5. Auto Break</a>
+                <a href="#" onclick="loadContent('PL2ALD2.html')">6. Auto Break (IQR)</a>
+                <a href="#" onclick="loadContent('FSTCrossSection.html')">7. FST Section</a>
+                <a href="#" onclick="loadContent('MarkRailLen.html')">8. Mark Rail Length</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">6. Layouts &amp; frames</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('Copylayout.html')">1. Copy Layout</a>
+                <a href="#" onclick="loadContent('DeleteLayouts.html')">2. Delete Layouts</a>
+                <a href="#" onclick="loadContent('SaveLayouts.html')">3. Save Layouts</a>
+                <a href="#" onclick="loadContent('OneLayoutOneDwg.html')">4. One Layout One DWG</a>
+                <a href="#" onclick="loadContent('hblock.html')">5. Frames to Layouts</a>
+                <a href="#" onclick="loadContent('newucs.html')">6. Straighten Frame</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">7. FU: Annotation</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('ADDD.html')">1. Auto Dimension</a>
+                <a href="#" onclick="loadContent('MDIM20.html')">2. Mark Every 20 m</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">8. FU: Text</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('TXED.html')">1. Text Edit</a>
+                <a href="#" onclick="loadContent('CT2.html')">2. Replace Text Columns</a>
+                <a href="#" onclick="loadContent('TXBB.html')">3. Block Numbering</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">9. FU: Table</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('TBSET.html')">1. Table Setup</a>
+                <a href="#" onclick="loadContent('TBSET2.html')">2. Table Match</a>
+                <a href="#" onclick="loadContent('EX2TB.html')">3. Excel to Table</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">10. FU: Layout</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('LYVO.html')">1. Add Viewports</a>
+                <a href="#" onclick="loadContent('LYVN1.html')">2. Layouts from Blocks</a>
+                <a href="#" onclick="loadContent('LYVN2.html')">3. Layouts from Blocks (2 Viewports)</a>
+                <a href="#" onclick="loadContent('LYOC.html')">4. Toggle Viewports</a>
+                <a href="#" onclick="loadContent('LYRN.html')">5. Rename Titles</a>
+                <a href="#" onclick="loadContent('LYEN.html')">6. Title Text Color</a>
+                <a href="#" onclick="loadContent('LYRB.html')">7. Rename Layout Tabs</a>
+                <a href="#" onclick="loadContent('LYADD.html')">8. Add to All Layouts</a>
+                <a href="#" onclick="loadContent('LYDEL.html')">9. Delete from All Layouts</a>
+                <a href="#" onclick="loadContent('LYPT.html')">10. Unify Plot Setup</a>
+                <a href="#" onclick="loadContent('LYMV.html')">11. Align Layouts by Block</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">11. FU: Single File</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('SFALL.html')">1. Single File Menu</a>
+                <a href="#" onclick="loadContent('SFRP.html')">2. Batch Replace Text</a>
+                <a href="#" onclick="loadContent('SFADD.html')">3. Batch Add Objects</a>
+                <a href="#" onclick="loadContent('SFDEL.html')">4. Batch Delete Objects</a>
+                <a href="#" onclick="loadContent('SFPT.html')">5. Batch Page Setup</a>
+                <a href="#" onclick="loadContent('SFXR.html')">6. Batch Xref Paths</a>
+                <a href="#" onclick="loadContent('SFAM.html')">7. Batch Move Attributes</a>
+                <a href="#" onclick="loadContent('SFOP.html')">8. Export Block Attributes</a>
+                <a href="#" onclick="loadContent('SFOT.html')">9. Export Text</a>
+                <a href="#" onclick="loadContent('SFIP.html')">10. Import Block Attributes</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">12. FU: Sleepers &amp; Lines</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('BKATPT.html')">1. Break at Point</a>
+                <a href="#" onclick="loadContent('BKATPT2.html')">2. Verify Breaks</a>
+                <a href="#" onclick="loadContent('MMB.html')">3. Measure with Blocks</a>
+                <a href="#" onclick="loadContent('MLen.html')">4. Mark Line Length</a>
+                <a href="#" onclick="loadContent('LDIV.html')">5. Divide Main Line</a>
+                <a href="#" onclick="loadContent('LMRK.html')">6. Main-line Spacing</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">13. FU: Chainage Marks</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('IBCH.html')">1. Chainage Blocks (zone chainage)</a>
+                <a href="#" onclick="loadContent('IBCC.html')">2. Chainage Blocks (TRA)</a>
+                <a href="#" onclick="loadContent('IMCC.html')">3. Custom Chainage Marks</a>
+                <a href="#" onclick="loadContent('IBSS.html')">4. Slope Marks</a>
+                <a href="#" onclick="loadContent('IMRR.html')">5. Curve Marks</a>
+                <a href="#" onclick="loadContent('IMAA.html')">6. Cant Marks</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">14. FU: Layer / Block / Attribute</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('LAYBT.html')">1. Layers from Text</a>
+                <a href="#" onclick="loadContent('BKCB.html')">2. Block Base Point</a>
+                <a href="#" onclick="loadContent('BKMM.html')">3. Block Mirror</a>
+                <a href="#" onclick="loadContent('BKAL.html')">4. Add Line to Block</a>
+                <a href="#" onclick="loadContent('ATTED.html')">5. Edit Attributes</a>
+                <a href="#" onclick="loadContent('ATT2T.html')">6. Attribute to Text</a>
+            </div>
+        </div>
+    </div>
+    <div class="main-content">
+        <iframe id="content-frame" src="Welcome.html"></iframe>
+    </div>
+    <script>
+        function toggleSubfolder(element) {
+            element.classList.toggle('open');
+            var sub = element.nextElementSibling;
+            sub.style.display = (sub.style.display === 'block') ? 'none' : 'block';
+        }
+        function loadContent(url) { document.getElementById('content-frame').src = url; }
+        if (location.hash.length > 1) { loadContent(location.hash.substring(1) + '.html'); }
+    </script>
+</body>
+</html>

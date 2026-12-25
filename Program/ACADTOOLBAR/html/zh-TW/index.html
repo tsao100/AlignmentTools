@@ -1,0 +1,203 @@
+﻿<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>軌道工具說明</title>
+    <style>
+        body { font-family: Arial, "Microsoft JhengHei", sans-serif; margin: 0; padding: 0; display: flex; height: 100vh; background-color: #ffffff; }
+        .sidebar { width: 250px; background-color: #f3f4f7; color: #2a57b5; padding: 20px; box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1); overflow-y: auto; }
+        .sidebar h2 { font-size: 1.2rem; margin-bottom: 20px; }
+        .sidebar a { display: block; margin: 5px 0; text-decoration: none; color: #2a57b5; font-weight: bold; padding-left: 10px; }
+        .sidebar a:hover { text-decoration: underline; }
+        .folder { cursor: pointer; font-weight: bold; padding-left: 5px; }
+        .folder::before { content: '\25B6'; display: inline-block; margin-right: 5px; transition: transform 0.2s ease; }
+        .folder.open::before { transform: rotate(90deg); }
+        .subfolder { margin-left: 20px; display: none; }
+        .subfolder a { font-weight: normal; }
+        .main-content { flex-grow: 1; padding: 20px; overflow-y: auto; background-color: #ffffff; color: #2a57b5; }
+        iframe { width: 100%; height: calc(100vh - 40px); border: none; }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>軌道工具說明</h2>
+        <a href="#" onclick="loadContent('Welcome.html')">歡迎使用軌道工具</a>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">1. 線形</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('ChMark.html')">1. 里程標示</a>
+                <a href="#" onclick="loadContent('ListAlignment.html')">2. 線形資料輸出</a>
+                <a href="#" onclick="loadContent('CalStrLen.html')">3. 曲線長度</a>
+                <a href="#" onclick="loadContent('ExtractALD.html')">4. 讀取線形至ALD資料檔</a>
+                <a href="#" onclick="loadContent('DesignAnAlignment.html')">5. 以IP法繪製線形</a>
+                <a href="#" onclick="loadContent('DesignAnReverse.html')">6. 以IP法繪製反向曲線</a>
+                <a href="#" onclick="loadContent('DesignAnAlignmentByTL.html')">7. 以長度繪製線形</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">2. 圖面工具</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('DwgNo.html')">1. 圖號</a>
+                <a href="#" onclick="loadContent('ExchangeSide.html')">2. 交換</a>
+                <a href="#" onclick="loadContent('ChangeLineColor.html')">3. 改變線的顏色</a>
+                <a href="#" onclick="loadContent('GetAtt.html')">4. 讀取圖塊中之屬性值</a>
+                <a href="#" onclick="loadContent('ReplaceBlock.html')">5. 代換</a>
+                <a href="#" onclick="loadContent('DwgCheck.html')">6. 圖檔檢查</a>
+                <a href="#" onclick="loadContent('ThisDwgCheck.html')">7. 本圖檔檢查</a>
+                <a href="#" onclick="loadContent('CheckLayer.html')">8. 檢視圖層</a>
+                <a href="#" onclick="loadContent('FixByLayer.html')">9. FixByLayer</a>
+                <a href="#" onclick="loadContent('ModifyMLDwg.html')">10. 修改高鐵主線圖</a>
+                <a href="#" onclick="loadContent('numcopyPlus.html')">11. 複製文字+1</a>
+                <a href="#" onclick="loadContent('joinc.html')">12. 連接Pline</a>
+                <a href="#" onclick="loadContent('VisualSS.html')">13. 視覺選取</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">3. 導電軌</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('ThirdRailReCount.html')">1. 重算導電軌組件數量 (1–8)</a>
+                <a href="#" onclick="loadContent('ThirdRailCount.html')">2. 算量</a>
+                <a href="#" onclick="loadContent('blockcount.html')">3. 圖塊計數</a>
+                <a href="#" onclick="loadContent('blockcountsettings.html')">4. 計數設定</a>
+                <a href="#" onclick="loadContent('resetcellname.html')">5. 重設起始格</a>
+                <a href="#" onclick="loadContent('setblockNameMap.html')">6. 圖塊名稱對照</a>
+                <a href="#" onclick="loadContent('BlockAlongTrack.html')">7. 佈支架</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">4. 系統與開發</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('TryIt.html')">1. 測試</a>
+                <a href="#" onclick="loadContent('LoadArx.html')">2. ARXAppReLOAD</a>
+                <a href="#" onclick="loadContent('UnloadArx.html')">3. ARXUNLOAD</a>
+                <a href="#" onclick="loadContent('SelectArx.html')">4. ARX Select</a>
+                <a href="#" onclick="loadContent('ReLoadALToolBar.html')">5. 重新安裝工具列</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">5. 軌道與軌道板</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('setplinth.html')">1. 佈設Plinth</a>
+                <a href="#" onclick="loadContent('Manual-setplinth.html')">2. 手動佈設Plinth</a>
+                <a href="#" onclick="loadContent('Set-Plinth-Principle.html')">3. Plinth原則</a>
+                <a href="#" onclick="loadContent('ALDBreak.html')">4. 手動斷線</a>
+                <a href="#" onclick="loadContent('PL2ALD.html')">5. 自動斷線</a>
+                <a href="#" onclick="loadContent('PL2ALD2.html')">6. 自動斷線(IQR)</a>
+                <a href="#" onclick="loadContent('FSTCrossSection.html')">7. FST斷面</a>
+                <a href="#" onclick="loadContent('MarkRailLen.html')">8. 標示軌條長度</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">6. 配置與圖框</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('Copylayout.html')">1. 複製配置</a>
+                <a href="#" onclick="loadContent('DeleteLayouts.html')">2. 刪除配置</a>
+                <a href="#" onclick="loadContent('SaveLayouts.html')">3. 配置另存</a>
+                <a href="#" onclick="loadContent('OneLayoutOneDwg.html')">4. 一圖一檔</a>
+                <a href="#" onclick="loadContent('hblock.html')">5. 圖框生成配置</a>
+                <a href="#" onclick="loadContent('newucs.html')">6. 圖框轉正</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">7. FU：標註</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('ADDD.html')">1. 自動標註</a>
+                <a href="#" onclick="loadContent('MDIM20.html')">2. 每20m標註</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">8. FU：文字</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('TXED.html')">1. 文字編輯</a>
+                <a href="#" onclick="loadContent('CT2.html')">2. 文字取代</a>
+                <a href="#" onclick="loadContent('TXBB.html')">3. 圖塊編號</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">9. FU：表格</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('TBSET.html')">1. 表格設定</a>
+                <a href="#" onclick="loadContent('TBSET2.html')">2. 表格複製格式</a>
+                <a href="#" onclick="loadContent('EX2TB.html')">3. Excel轉表格</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">10. FU：出圖配置</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('LYVO.html')">1. 配置新增視埠</a>
+                <a href="#" onclick="loadContent('LYVN1.html')">2. 圖塊生成配置</a>
+                <a href="#" onclick="loadContent('LYVN2.html')">3. 圖塊生成配置(雙視埠)</a>
+                <a href="#" onclick="loadContent('LYOC.html')">4. 切換視埠顯示</a>
+                <a href="#" onclick="loadContent('LYRN.html')">5. 批次改圖名圖號</a>
+                <a href="#" onclick="loadContent('LYEN.html')">6. 批次改標題顏色</a>
+                <a href="#" onclick="loadContent('LYRB.html')">7. 配置頁籤命名</a>
+                <a href="#" onclick="loadContent('LYADD.html')">8. 全配置加物件</a>
+                <a href="#" onclick="loadContent('LYDEL.html')">9. 全配置刪物件</a>
+                <a href="#" onclick="loadContent('LYPT.html')">10. 統一出圖設定</a>
+                <a href="#" onclick="loadContent('LYMV.html')">11. 配置圖框對齊</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">11. FU：批次一圖一檔</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('SFALL.html')">1. 一圖一檔選單</a>
+                <a href="#" onclick="loadContent('SFRP.html')">2. 批次取代文字</a>
+                <a href="#" onclick="loadContent('SFADD.html')">3. 批次新增物件</a>
+                <a href="#" onclick="loadContent('SFDEL.html')">4. 批次刪除物件</a>
+                <a href="#" onclick="loadContent('SFPT.html')">5. 批次頁面設置</a>
+                <a href="#" onclick="loadContent('SFXR.html')">6. 批次外參路徑</a>
+                <a href="#" onclick="loadContent('SFAM.html')">7. 批次移動屬性</a>
+                <a href="#" onclick="loadContent('SFOP.html')">8. 匯出圖塊屬性</a>
+                <a href="#" onclick="loadContent('SFOT.html')">9. 匯出文字</a>
+                <a href="#" onclick="loadContent('SFIP.html')">10. 匯入圖塊屬性</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">12. FU：軌枕與線</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('BKATPT.html')">1. 切斷線段</a>
+                <a href="#" onclick="loadContent('BKATPT2.html')">2. 驗證切斷點</a>
+                <a href="#" onclick="loadContent('MMB.html')">3. 多重等分插入</a>
+                <a href="#" onclick="loadContent('MLen.html')">4. 標示線長</a>
+                <a href="#" onclick="loadContent('LDIV.html')">5. 主線切分</a>
+                <a href="#" onclick="loadContent('LMRK.html')">6. 主線間距測量</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">13. FU：里程標</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('IBCH.html')">1. 里程標(區域里程)</a>
+                <a href="#" onclick="loadContent('IBCC.html')">2. 里程標(台鐵)</a>
+                <a href="#" onclick="loadContent('IMCC.html')">3. 自訂里程標</a>
+                <a href="#" onclick="loadContent('IBSS.html')">4. 坡度標</a>
+                <a href="#" onclick="loadContent('IMRR.html')">5. 曲線標</a>
+                <a href="#" onclick="loadContent('IMAA.html')">6. 超高標</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder open" onclick="toggleSubfolder(this)">14. FU：圖層圖塊屬性</span>
+            <div class="subfolder" style="display:block">
+                <a href="#" onclick="loadContent('LAYBT.html')">1. 文字建圖層</a>
+                <a href="#" onclick="loadContent('BKCB.html')">2. 圖塊基準點</a>
+                <a href="#" onclick="loadContent('BKMM.html')">3. 圖塊鏡射</a>
+                <a href="#" onclick="loadContent('BKAL.html')">4. 圖塊加線</a>
+                <a href="#" onclick="loadContent('ATTED.html')">5. 屬性編修</a>
+                <a href="#" onclick="loadContent('ATT2T.html')">6. 屬性轉文字</a>
+            </div>
+        </div>
+    </div>
+    <div class="main-content">
+        <iframe id="content-frame" src="Welcome.html"></iframe>
+    </div>
+    <script>
+        function toggleSubfolder(element) {
+            element.classList.toggle('open');
+            var sub = element.nextElementSibling;
+            sub.style.display = (sub.style.display === 'block') ? 'none' : 'block';
+        }
+        function loadContent(url) { document.getElementById('content-frame').src = url; }
+        if (location.hash.length > 1) { loadContent(location.hash.substring(1) + '.html'); }
+    </script>
+</body>
+</html>

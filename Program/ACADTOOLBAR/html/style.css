@@ -1,0 +1,7 @@
+body { font-family: Arial, "Microsoft JhengHei", sans-serif; margin: 20px; line-height: 1.6; background-color: #ffffff; color: #2a57b5; }
+h1 { color: #2a57b5; } h2 { color: #2a57b5; font-size: 1.1rem; }
+.content { margin-top: 10px; }
+.callout { background-color: #faebd7; border-left: 4px solid #2a57b5; padding: 8px 12px; margin: 12px 0; font-size: 1.05rem; }
+.hint { color: #777777; font-size: 0.9rem; }
+table.info { border-collapse: collapse; margin: 10px 0; } table.info td { border: 1px solid #c9d3ea; padding: 4px 10px; } table.info td:first-child { background: #f3f4f7; font-weight: bold; }
+.nav-link { display: inline-block; margin-top: 16px; text-decoration: none; color: #2a57b5; font-weight: bold; } .nav-link:hover { text-decoration: underline; }

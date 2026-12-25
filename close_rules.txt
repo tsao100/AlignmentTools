@@ -1,0 +1,10 @@
+# excel / acad / both / none  path-pattern (first match wins)
+# Files not listed here use built-in rules; everything else updates without closing.
+excel Program/*.xlam
+excel Program/*.xlsm
+acad  Program/*.dvb
+acad  Program/*.lsp
+acad  Program/*.dll
+acad  Program/*.cuix
+acad  Program/*.mnr
+none  DataTable/*

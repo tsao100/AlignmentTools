@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+	<Document>
+		<name>GTest</name>
+		<open>1</open>
+		<Placemark>
+			<name>X101H.ALD
+			</name><styleUrl>#msn_ylw-pushpin0310
+			</styleUrl><LineString>
+			<tessellate>1
+			</tessellate><coordinates> 121.185656956687000,24.935533717407900,0 121.205460269877000,24.935507734018300,0 121.205430344987000,24.917450906952500,0 121.185629916068000,24.917476869009400,0
+			</coordinates></LineString></Placemark></Document>
+</kml>

@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LandXML xmlns="http://www.landxml.org/schema/LandXML-1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.landxml.org/schema/LandXML-1.2 http://www.landxml.org/schema/LandXML-1.2/LandXML-1.2.xsd" date="2015-01-06" time="11:30:34" version="1.2" language="English" readOnly="false">
+	<Units>
+		<Metric areaUnit="squareMeter" linearUnit="meter" volumeUnit="cubicMeter" temperatureUnit="celsius" pressureUnit="milliBars" diameterUnit="millimeter" angularUnit="decimal degrees" directionUnit="decimal degrees"></Metric>
+	</Units>
+	<Project name="U:\大魯閣草衙道\線形資料\線形.dwg"></Project>
+	<Application name="AutoCAD Civil 3D" desc="Civil 3D" manufacturer="Autodesk, Inc." version="2014" manufacturerURL="www.autodesk.com/civil" timeStamp="2015-01-06T11:30:34"></Application>
+	<Alignments name="">
+		<Alignment name="TrackCenterline" length="452.811680451052" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="270.84081338122" length="18.938380590879">
+					<Start>2498660.8381411899 180248.70573704079</Start>
+					<End>2498641.9017997952 180248.98364707924</End>
+				</Line>
+				<Curve rot="ccw" chord="9.021173745787" crvType="arc" delta="35.000000000132" dirEnd="305.840813381393" dirStart="270.840813381262" external="0.727936857802" length="9.162978329867" midOrd="0.69424572036" radius="14.999999601979" tangent="4.729481707708">
+					<Start>2498641.9017997952 180248.98364707924</Start>
+					<Center>2498642.1219163169 180263.98203155145</Center>
+					<End>2498633.3388875015 180251.82232790024</End>
+					<PI>2498637.172827336 180249.05304955193</PI>
+				</Curve>
+				<Line dir="305.840813381656" length="44.042894452051">
+					<Start>2498633.3388875015 180251.82232790024</Start>
+					<End>2498597.6356502557 180277.61099599081</End>
+				</Line>
+				<Curve rot="cw" chord="21.92030963647" crvType="arc" delta="89.999999999995" dirEnd="215.84081338146" dirStart="305.840813381455" external="6.420310046812" length="24.347342420755" midOrd="4.539844771421" radius="15.499999589657" tangent="15.499999589656">
+					<Start>2498597.6356502557 180277.61099599081</Start>
+					<Center>2498588.5598538122 180265.04596888382</Center>
+					<End>2498575.9948267052 180274.12176532709</End>
+					<PI>2498585.0706231487 180286.68679243437</PI>
+				</Curve>
+				<Line dir="215.840813381339" length="44.596364819072">
+					<Start>2498575.9948267052 180274.12176532709</Start>
+					<End>2498549.8820821941 180237.9698590264</End>
+				</Line>
+				<Curve rot="ccw" chord="53.491512295939" crvType="arc" delta="52.944281872309" dirEnd="268.785095253791" dirStart="215.840813381482" external="7.027781511364" length="55.443120853755" midOrd="6.290927134981" radius="59.999998406161" tangent="29.878478407256">
+					<Start>2498549.8820821941 180237.9698590264</Start>
+					<Center>2498501.2432675906 180273.10197428757</Center>
+					<End>2498502.5154174976 180213.11546377602</End>
+					<PI>2498532.3871792755 180213.74896218482</PI>
+				</Curve>
+				<Line dir="268.785095253791" length="63.643473983742">
+					<Start>2498502.5154174976 180213.11546377602</Start>
+					<End>2498438.8862504554 180211.76606308157</End>
+				</Line>
+				<Curve rot="ccw" chord="12.433607332691" crvType="arc" delta="22.055718127392" dirEnd="290.840813381175" dirStart="268.785095253783" external="0.611425977213" length="12.510708925074" midOrd="0.600135562369" radius="32.499999137781" tangent="6.333761061966">
+					<Start>2498438.8862504554 180211.76606308157</Start>
+					<Center>2498438.1971692555 180244.25875627642</Center>
+					<End>2498426.6345543861 180213.88515126586</End>
+					<PI>2498432.5539132119 180211.63177151885</PI>
+				</Curve>
+				<Line dir="290.840813381181" length="26.068367455151">
+					<Start>2498426.6345543861 180213.88515126586</Start>
+					<End>2498402.2717753905 180223.15956668602</End>
+				</Line>
+				<Curve rot="ccw" chord="5.873678493382" crvType="arc" delta="15.000000000992" dirEnd="305.840813382161" dirStart="290.84081338117" external="0.194151607893" length="5.890486068515" midOrd="0.192490613973" radius="22.499999398947" tangent="2.962181116784">
+					<Start>2498402.2717753905 180223.15956668602</Start>
+					<Center>2498410.2766626063 180244.18744707407</Center>
+					<End>2498397.1021193853 180225.94789160072</End>
+					<PI>2498399.5034024185 180224.21343008088</PI>
+				</Curve>
+				<Line dir="305.84081338094" length="6.513613643117">
+					<Start>2498397.1021193853 180225.94789160072</Start>
+					<End>2498391.8218784719 180229.76184212326</End>
+				</Line>
+				<Curve rot="cw" chord="39.999998944253" crvType="arc" delta="60.000000000427" dirEnd="245.840813380996" dirStart="305.840813381423" external="6.188021371905" length="41.887900942316" midOrd="5.358983707219" radius="39.999998943995" tangent="23.094010158099">
+					<Start>2498391.8218784719 180229.76184212326</Start>
+					<Center>2498368.400468294 180197.3359657157</Center>
+					<End>2498352.0295406738 180233.83244012587</End>
+					<PI>2498373.1007899991 180243.28419959432</PI>
+				</Curve>
+				<Line dir="245.840813381014" length="23.786854878484">
+					<Start>2498352.0295406738 180233.83244012587</Start>
+					<End>2498330.3261315916 180224.09711788065</End>
+				</Line>
+				<Curve rot="ccw" chord="12.997446371876" crvType="arc" delta="51.347755809001" dirEnd="297.188569213813" dirStart="245.840813404812" external="1.643095562141" length="13.442810688538" midOrd="1.480880361304" radius="14.999999612672" tangent="7.210591419413">
+					<Start>2498330.3261315916 180224.09711788065</Start>
+					<Center>2498324.1870337361 180237.78329579494</Center>
+					<End>2498317.3332267869 180224.44068290677</End>
+					<PI>2498323.7471022862 180221.14601604984</PI>
+				</Curve>
+				<Curve rot="cw" chord="15.32042907561" crvType="arc" delta="32.347755819173" dirEnd="264.840813378679" dirStart="297.188569197852" external="1.133282902357" length="15.525807815193" midOrd="1.088428451891" radius="27.499999267787" tangent="7.97589418854">
+					<Start>2498317.3332267869 180224.44068290677</Start>
+					<Center>2498304.7679140638 180199.97922596132</Center>
+					<End>2498302.2950271997 180227.36781464869</End>
+					<PI>2498310.2386086965 180228.08503226656</PI>
+				</Curve>
+				<Line dir="264.840813381494" length="30.281405060602">
+					<Start>2498302.2950271997 180227.36781464869</Start>
+					<End>2498272.1363010118 180224.64481498505</End>
+				</Line>
+				<Curve rot="cw" chord="16.533258205834" crvType="arc" delta="30.428915361376" dirEnd="235.411898018683" dirStart="265.84081338006" external="1.144168124255" length="16.72916952394" midOrd="1.104065379867" radius="31.499999165178" tangent="8.566896206576">
+					<Start>2498272.1363010118 180224.64481498505</Start>
+					<Center>2498274.4209255083 180193.22777441284</Center>
+					<End>2498256.5392327621 180219.16028319878</End>
+					<PI>2498263.591966636 180224.02347716122</PI>
+				</Curve>
+			</CoordGeom>
+			<Profile name="P101H.ALD">
+				<ProfAlign name="Vertical1">
+					<PVI>0 5.77</PVI>
+					<ParaCurve length="25">269.46633 5.77000</ParaCurve>
+					<ParaCurve length="20">390.05700 5.57000</ParaCurve>
+					<ParaCurve length="15">431.85900 5.77000</ParaCurve>
+					<PVI>452.81167 5.7700</PVI>
+				</ProfAlign>
+			</Profile>
+		</Alignment>
+	<Alignment name="DLUGH.ALD" desc="" staStart="0" length="449.35268">
+			<BackGround>
+				<ID></ID>
+				<NickName1></NickName1>
+				<NickName2></NickName2>
+				<DateOfDesign></DateOfDesign>
+				<BeforeAlignment></BeforeAlignment>
+				<AfterAlignment></AfterAlignment>
+				<StartTurnoutNo></StartTurnoutNo>
+				<EndTurnoutNo></EndTurnoutNo>
+				<IntersectAlignment></IntersectAlignment>
+				<StartContinuousChainage></StartContinuousChainage>
+			</BackGround>
+			<CoordGeom>
+				<Line dir="270.841235555556" length="13.81276">
+					<Start>2498655.6976234 180248.788361053</Start>
+					<End>2498641.88635224 180248.991157247</End>
+				</Line>
+				<Curve rot="ccw" chord="9.02117398629927" crvType="arc" delta="35.0000054508522" dirStart="270.841235555556" dirEnd="305.841235555556" length="9.16298" radius="15">
+					<Start>2498641.88635224 180248.991157247</Start>
+					<Center>2498641.6661252000 180233.9927739990</Center>
+					<End>2498633.32346063 180251.829901224</End>
+					<PI>2498637.1573801400 180249.0605945670</PI>
+					<CurveNo>埋入式軌</CurveNo>
+					<AppliedCant></AppliedCant>
+					<SpeedLimit></SpeedLimit>
+					<GaugeWidening></GaugeWidening>
+				</Curve>
+				<Line dir="305.841235555556" length="43.7799">
+					<Start>2498633.32346063 180251.829901224</Start>
+					<End>2498597.83360988 180277.464836782</End>
+				</Line>
+				<Curve rot="cw" chord="21.920310209938" crvType="arc" delta="89.9999886690355" dirStart="305.841235555556" dirEnd="215.841235555556" length="24.34734" radius="15.5">
+					<Start>2498597.83360988 180277.464836782</Start>
+					<Center>2498606.9094991500 180290.0297973480</Center>
+					<End>2498576.19276006 180273.975765448</End>
+					<PI>2498585.2686493400 180286.5407260310</PI>
+					<CurveNo></CurveNo>
+					<AppliedCant></AppliedCant>
+					<SpeedLimit></SpeedLimit>
+					<GaugeWidening></GaugeWidening>
+				</Curve>
+				<Line dir="215.841235555556" length="48.14226">
+					<Start>2498576.19276006 180273.975765448</Start>
+					<End>2498548.00347893 180234.9495944</End>
+				</Line>
+				<Curve rot="ccw" chord="46.8048889512371" crvType="arc" delta="52.9440504675047" dirStart="215.841235555556" dirEnd="268.785291111111" length="48.51252" radius="52.5">
+					<Start>2498548.00347893 180234.9495944</Start>
+					<Center>2498590.5622163300 180204.2086791420</Center>
+					<End>2498506.55769325 180213.202307693</End>
+					<PI>2498532.6953580300 180213.7565267240</PI>
+					<CurveNo></CurveNo>
+					<AppliedCant></AppliedCant>
+					<SpeedLimit></SpeedLimit>
+					<GaugeWidening></GaugeWidening>
+				</Curve>
+				<Line dir="268.785291111111" length="66.35964">
+					<Start>2498506.55769325 180213.202307693</Start>
+					<End>2498440.21296487 180211.795544263</End>
+				</Line>
+				<Curve rot="ccw" chord="12.4337336188916" crvType="arc" delta="22.0559486204139" dirStart="268.785291111111" dirEnd="290.841235555556" length="12.51084" radius="32.5">
+					<Start>2498440.21296487 180211.795544263</Start>
+					<Center>2498440.9019350200 180179.3028478510</Center>
+					<End>2498427.96115579 180213.914720039</End>
+					<PI>2498433.8805603900 180211.6612729300</PI>
+					<CurveNo></CurveNo>
+					<AppliedCant></AppliedCant>
+					<SpeedLimit></SpeedLimit>
+					<GaugeWidening></GaugeWidening>
+				</Curve>
+				<Line dir="290.841235555556" length="27.23742">
+					<Start>2498427.96115579 180213.914720039</Start>
+					<End>2498402.50587992 180223.60524154</End>
+				</Line>
+				<Curve rot="ccw" chord="5.87367864779164" crvType="arc" delta="15.0000096117341" dirStart="290.841235555556" dirEnd="305.841235555556" length="5.89049" radius="22.5">
+					<Start>2498402.50587992 180223.60524154</Start>
+					<Center>2498394.5008375500 180202.5774195730</Center>
+					<End>2498397.33624432 180226.393604612</End>
+					<PI>2498399.7375146100 180224.6591253730</PI>
+					<CurveNo></CurveNo>
+					<AppliedCant></AppliedCant>
+					<SpeedLimit></SpeedLimit>
+					<GaugeWidening></GaugeWidening>
+				</Curve>
+				<Line dir="305.841235555556" length="11.37204">
+					<Start>2498397.33624432 180226.393604612</Start>
+					<End>2498388.1175826 180233.052404074</End>
+				</Line>
+				<Curve rot="cw" chord="32.8912888719442" crvType="arc" delta="60.798155923158" dirStart="305.841235555556" dirEnd="245.043086944444" length="34.48666" radius="32.5">
+					<Start>2498388.1175826 180233.052404074</Start>
+					<Center>2498407.1476730000 180259.3982891310</Center>
+					<End>2498355.37455301 180236.171842631</End>
+					<PI>2498372.6611158500 180244.2168784800</PI>
+					<CurveNo></CurveNo>
+					<AppliedCant></AppliedCant>
+					<SpeedLimit></SpeedLimit>
+					<GaugeWidening></GaugeWidening>
+				</Curve>
+				<Line dir="245.043086944444" length="27.59917">
+					<Start>2498355.37455301 180236.171842631</Start>
+					<End>2498330.35244484 180224.526742339</End>
+				</Line>
+				<Curve rot="ccw" chord="13.1323838182198" crvType="arc" delta="51.9203276763513" dirStart="245.043086944444" dirEnd="296.963413611111" length="13.59271" radius="15">
+					<Start>2498330.35244484 180224.526742339</Start>
+					<Center>2498336.6814937000 180210.9273621870</Center>
+					<End>2498317.22207417 180224.75667889</End>
+					<PI>2498323.7312846400 180221.4453043640</PI>
+					<CurveNo></CurveNo>
+					<AppliedCant></AppliedCant>
+					<SpeedLimit></SpeedLimit>
+					<GaugeWidening></GaugeWidening>
+				</Curve>
+				<Curve rot="cw" chord="15.0780010802691" crvType="arc" delta="31.8222009505394" dirStart="296.963413611111" dirEnd="265.141220555556" length="15.27356" radius="27.5">
+					<Start>2498317.22207417 180224.75667889</Start>
+					<Center>2498329.6911641100 180249.2673254760</Center>
+					<End>2498302.42373163 180227.647210787</End>
+					<PI>2498310.2349003500 180228.3112035920</PI>
+					<CurveNo></CurveNo>
+					<AppliedCant></AppliedCant>
+					<SpeedLimit></SpeedLimit>
+					<GaugeWidening></GaugeWidening>
+				</Curve>
+				<Line dir="265.141220555556" length="31.14451">
+					<Start>2498302.42373163 180227.647210787</Start>
+					<End>2498271.3911413 180225.009267974</End>
+				</Line>
+				<Curve rot="cw" chord="15.157705210031" crvType="arc" delta="27.8437298492228" dirStart="265.141220555556" dirEnd="237.297487222222" length="15.30789" radius="31.5">
+					<Start>2498271.3911413 180225.009267974</Start>
+					<Center>2498268.7230882800 180256.3960724160</Center>
+					<End>2498257.04046166 180220.129306796</End>
+					<PI>2498263.6109789900 180224.3479108860</PI>
+					<CurveNo></CurveNo>
+					<AppliedCant></AppliedCant>
+					<SpeedLimit></SpeedLimit>
+					<GaugeWidening></GaugeWidening>
+				</Curve>
+				<Curve rot="cw" chord="0.819887657982279" crvType="arc" delta="3.13213108286216" dirStart="237.297487222222" dirEnd="234.165356944444" length="0.81999" radius="15">
+					<Start>2498257.04046166 180220.129306796</Start>
+					<Center>2498248.9363032800 180232.7516131190</Center>
+					<End>2498256.36290058 180219.667650263</End>
+					<PI>2498256.6953702900 180219.9077407010</PI>
+					<CurveNo></CurveNo>
+					<AppliedCant></AppliedCant>
+					<SpeedLimit></SpeedLimit>
+					<GaugeWidening></GaugeWidening>
+				</Curve>
+			</CoordGeom>
+			<Profile name="DLUGH.ALD">
+				<ProfAlign name="Vertical1">
+					<PVI>0 5.77</PVI>
+					<PVI>449.3527 5.77</PVI>
+				</ProfAlign></Profile><Notes>
+				
+			<No1></No1>
+					</Notes>
+		</Alignment></Alignments>
+</LandXML>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sidebar with Subfolders</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            height: 100vh;
+            background-color: #ffffff;
+        }
+        .sidebar {
+            width: 250px;
+            background-color: #f3f4f7;
+            color: #2a57b5;
+            padding: 20px;
+            box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+            overflow-y: auto; /* Enable vertical scrollbar */
+        }
+        .sidebar h2 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+        .sidebar a {
+            display: block;
+            margin: 5px 0;
+            text-decoration: none;
+            color: #2a57b5;
+            font-weight: bold;
+            padding-left: 10px; /* Indent for better visibility */
+        }
+        .sidebar a:hover {
+            text-decoration: underline;
+        }
+        .folder {
+            cursor: pointer;
+            font-weight: bold;
+            padding-left: 5px;
+        }
+        .folder::before {
+            content: '▶'; /* Right-pointing arrow */
+            display: inline-block;
+            margin-right: 5px;
+            transition: transform 0.2s ease;
+        }
+        .folder.open::before {
+            transform: rotate(90deg); /* Rotate arrow when open */
+        }
+        .subfolder {
+            margin-left: 20px; /* Indent subfolder content */
+            display: none; /* Hidden by default */
+        }
+        .subfolder a {
+            font-weight: normal; /* Subitems are less bold */
+        }
+        .main-content {
+            flex-grow: 1;
+            padding: 20px;
+            overflow-y: auto; /* Enable vertical scrollbar */
+            background-color: #ffffff;
+            color: #2a57b5;
+        }
+        iframe {
+            width: 100%;
+            height: calc(100vh - 40px); /* Full height minus padding */
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>軌道工具目錄</h2>
+        <!-- Top-level item -->
+        <div>
+            <span class="folder" onclick="toggleSubfolder(this)">1. 線形</span>
+            <div class="subfolder">
+                <a href="#" onclick="loadContent('ChMark.html')">1. 里程標示</a>
+                <a href="#" onclick="loadContent('ChMark2.html')">2. Subitem 2</a>
+            </div>
+        </div>
+        <!-- Another top-level item -->
+        <div>
+            <span class="folder" onclick="toggleSubfolder(this)">2. 鋼軌</span>
+            <div class="subfolder">
+                <a href="#" onclick="loadContent('BlockAlongTrack.html')">1. 佈支架</a>
+                <a href="#" onclick="loadContent('ThirdRailCount.html')">2. 計算導電軌數量</a>
+                <a href="#" onclick="loadContent('ChMark5.html')">3. Subitem 3</a>
+            </div>
+        </div>
+        <div>
+            <span class="folder" onclick="toggleSubfolder(this)">3. 導電軌</span>
+            <div class="subfolder">
+                <a href="#" onclick="loadContent('BlockAlongTrack.html')">1. 佈支架</a>
+                <a href="#" onclick="loadContent('ThirdRailCount.html')">2. 計算導電軌數量</a>
+                <a href="#" onclick="loadContent('ChMark5.html')">3. Subitem 3</a>
+            </div>
+        </div>
+    </div>
+    <div class="main-content">
+        <iframe id="content-frame" src=""></iframe>
+    </div>
+
+    <script>
+        // Function to toggle the visibility of subfolders
+        function toggleSubfolder(element) {
+            element.classList.toggle('open'); // Toggle arrow direction
+            const subfolder = element.nextElementSibling;
+            if (subfolder.style.display === 'block') {
+                subfolder.style.display = 'none';
+            } else {
+                subfolder.style.display = 'block';
+            }
+        }
+
+        // Function to load content into the iframe
+        function loadContent(url) {
+            document.getElementById('content-frame').src = url;
+        }
+    </script>
+</body>
+</html>

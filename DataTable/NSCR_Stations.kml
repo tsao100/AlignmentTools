@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+	<Document>
+		<name>Stations</name>
+		<Style id="icon-1626-0288D1-labelson-nodesc">
+			<IconStyle>
+				<color>ffd18802</color>
+				<scale>1</scale>
+				<Icon>
+					<href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+				</Icon>
+			</IconStyle>
+			<BalloonStyle>
+				<text><![CDATA[<h3>$[name]</h3>]]></text>
+			</BalloonStyle>
+		</Style>
+		<Placemark>
+			<name>Tutuban St Center</name>
+			<styleUrl>#icon-1626-0288D1-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>120.97258175,14.61046102,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Solis St Center</name>
+			<styleUrl>#icon-1626-0288D1-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>120.97666209,14.63503993,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Caloocan St Center</name>
+			<styleUrl>#icon-1626-0288D1-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>120.9742775,14.65394676,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Malabon St</name>
+			<styleUrl>#icon-1626-0288D1-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>120.97301726,14.66778067,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Valenzuela Polo St</name>
+			<styleUrl>#icon-1626-0288D1-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>120.9647429,14.69431152,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Valenzuela St Center</name>
+			<styleUrl>#icon-1626-0288D1-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>120.96135958,14.71514545,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Meycauayan St Center</name>
+			<styleUrl>#icon-1626-0288D1-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>120.96056562,14.73962514,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Marilao St Center</name>
+			<styleUrl>#icon-1626-0288D1-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>120.954469,14.75438979,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Tabingllog St Center</name>
+			<styleUrl>#icon-1626-0288D1-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>120.94396615,14.77536813,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Bocaue St Center</name>
+			<styleUrl>#icon-1626-0288D1-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>120.93223579,14.79886272,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Balagtas St Center</name>
+			<styleUrl>#icon-1626-0288D1-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>120.90682366,14.82453974,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Tuktukan St Center</name>
+			<styleUrl>#icon-1626-0288D1-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>120.88819356,14.83068129,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Guiguinto St Center</name>
+			<styleUrl>#icon-1626-0288D1-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>120.86750611,14.83503322,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Malolos south St</name>
+			<styleUrl>#icon-1626-0288D1-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>120.8424281,14.84290327,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Malolos St Center</name>
+			<styleUrl>#icon-1626-0288D1-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>120.81344129,14.85490654,0</coordinates>
+			</Point>
+		</Placemark>
+	</Document>
+</kml>

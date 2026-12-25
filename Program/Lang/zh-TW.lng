@@ -1,0 +1,548 @@
+; AlignmentTools language file - UTF-8, key=value. Escapes: \n \t \\ \s(space at either end)
+@code=zh-TW
+@name=Chinese (Traditional)
+@native=繁體中文
+
+[system]
+sys.pickLanguage=選擇語言
+sys.languageSet=語言已設定為
+sys.keywordError=使用者輸入的是關鍵字
+cs.valdNotFound=\s找不到，將不能計算高程、坡度等相關資訊。以預設值=0進行。
+
+[vba]
+;   [ChainageMark]
+txt.countUnit=個
+; Select a line:   [AdjustLineAngle]
+prm.selectALine=選取一條直線：\s
+; Base point:   [AdjustLineAngle]
+prm.basePoint=基準點:\s
+; Select the first line, then the second line.  [CreateAlignment]
+prm.selectTheFirstLineThen=請選取第一條直線後，再選取第二條直線。
+; The start and end radii are the same. Please set them again.  [CreateAlignmentCurve]
+msg.theStartAndEndRadii=起迄的半徑值相同，請重新設定。
+; Error!  [CreateAlignmentCurve]
+msg.error=錯誤！
+; The polyline has no extended data, so the first and last tangent azimuths cannot be extracted.  [CreateAlignmentCurve]
+msg.thePolylineHasNoExtended=聚合線沒有擴充資訊，無法提取前末切線方位角
+; Horizontal alignment files (*H.ALD)|*.ALD  [CreatePlanProfile]
+txt.horizontalAlignmentFilesHAld=水平線型檔 (*H.ALD)|*.ALD
+; Select the file to open  [CreatePlanProfile]
+txt.selectTheFileToOpen=選取欲開啟的檔案
+; Vertical alignment files (*V.ALD)|*.ALD  [CreatePlanProfile]
+txt.verticalAlignmentFilesVAld=垂直線型檔 (*V.ALD)|*.ALD
+; Select a circular curve, or right-click to cancel:   [CurveDataInput]
+prm.selectACircularCurveOr=請選取圓曲線，否則按右鍵取消選取：\s
+; Select the start block:   [DwgCheckForm]
+prm.selectTheStartBlock=選擇起始圖塊：\s
+; Select the next block:   [DwgCheckForm]
+prm.selectTheNextBlock=選擇下一個圖塊：\s
+; Select the Ansaldo start block (press Enter to skip):   [DwgCheckForm]
+prm.selectTheAnsaldoStartBlock=選擇Ansaldo起始圖塊(可按Enter不選取)：\s
+; Select the Senyeh start block (press Enter to skip):   [DwgCheckForm]
+prm.selectTheSenyehStartBlock=選擇Senyeh起始圖塊(可按Enter不選取)：\s
+; Page  [DwgCheckForm]
+out.pagePrefix=第
+;  of  [DwgCheckForm]
+out.pageOf=\s頁 共
+;   [DwgCheckForm]
+out.pageSuffix=\s頁
+; Select a frame block:   [DwgCheckForm]
+prm.selectAFrameBlock=選擇一個外框圖塊：\s
+; Enter the starting View number:   [DwgCheckForm]
+prm.enterTheStartingViewNumber=輸入View起始編號：\s
+; About to open:   [DwgCheckForm]
+ui.aboutToOpen=即將開啟：\s
+; Please open the file Program\Modifier.xlsx first.  [DwgCheckForm]
+msg.pleaseOpenTheFileProgram=請先開啟檔案Program\\Modifier.xlsx
+; Layer 0 contains entities:   [DwgCheckForm]
+txt.layer0ContainsEntities=圖層0有圖元
+; Layer name (  [DwgCheckForm]
+txt.layerName=圖層名稱(
+; ) is not numeric  [DwgCheckForm]
+txt.isNotNumeric=)非數字
+; Color (  [DwgCheckForm]
+txt.color=顏色(
+; ) is not allowed, layer name (  [DwgCheckForm]
+txt.isNotAllowedLayerName=)不可使用，圖層名稱(
+; Color in block (  [DwgCheckForm]
+txt.colorInBlock=圖塊中顏色(
+; ) is not allowed,   [DwgCheckForm]
+txt.isNotAllowed=)不可使用，
+; Linetype in block (  [DwgCheckForm]
+txt.linetypeInBlock=圖塊中線型(
+; Linetype (  [DwgCheckForm]
+txt.linetype=線型(
+; ) is not allowed  [DwgCheckForm]
+txt.isNotAllowed2=)不可使用
+; Font (  [DwgCheckForm]
+txt.font=字型(
+; List   [DwgCheckForm]
+ui.list=列出
+; Select the first object, then select the other connected objects.  [ExtractAlignmentData]
+prm.selectTheFirstObjectThen=請選取第一個物件後，再選取其他相連的物件。
+; File name (4 characters max)  [ExtractAlignmentData]
+msg.fileName4CharactersMax=存檔名稱(限四個字元)
+; This alignment file does not exist.  [ModifyMainlineDwg]
+msg.thisAlignmentFileDoesNot=無此線形檔。
+; The drawing number format is invalid.  [ModifyMainlineDwg]
+msg.theDrawingNumberFormatIs=圖號格式不符
+;  %  [ModifyMainlineDwg]
+out.gradientSuffix=\s%。
+; ModelSpace color (  [Module1]
+txt.modelspaceColor=ModelSpace顏色(
+; ModelSpace linetype (  [Module1]
+txt.modelspaceLinetype=ModelSpace線型(
+; ModelSpace width factor (  [Module1]
+txt.modelspaceWidthFactor=ModelSpace寬度係數(
+; PaperSpace color (  [Module1]
+txt.paperspaceColor=PaperSpace顏色(
+; PaperSpace width factor (  [Module1]
+txt.paperspaceWidthFactor=PaperSpace寬度係數(
+; PaperSpace linetype (  [Module1]
+txt.paperspaceLinetype=PaperSpace線型(
+; Point:   [Module1]
+prm.point=點位:\s
+; Text position:   [Module1]
+prm.textPosition=文字位置:\s
+; Select the first line, then the second and third lines.  [ReverseCurve]
+prm.selectTheFirstLineThen2=請選取第一條直線後，再選取第二條及第三條直線。
+; Select the second circular curve, or right-click to cancel:   [ReverseCurve]
+prm.selectTheSecondCircularCurve=請選取第二條圓曲線，否則按右鍵取消選取：\s
+; Radius  [SpaceEditor]
+lst.radius=半徑
+; Base-plate spacing  [SpaceEditor]
+lst.basePlateSpacing=基鈑間距
+; New alignment data is available. Update now?  [Updater]
+msg.newAlignmentDataIsAvailable=線形資料庫有新的更新資料，是否更新?
+; New alignment data files  [Updater]
+msg.newAlignmentDataFiles=有新的線形資料檔
+; A program update is available. Update now?  [Updater]
+msg.aProgramUpdateIsAvailable=線形程式有更新，是否更新?
+; New alignment program  [Updater]
+msg.newAlignmentProgram=有新的線形程式
+; The following alignment files were updated:  [Updater]
+txt.theFollowingAlignmentFilesWere=已更新以下線形檔：
+; . Version:   [Updater]
+txt.version=。 版本號：
+; Insertion point:   [UserForm2]
+prm.insertionPoint=插入點:\s
+;  to   [drawingNumber]
+out.chainageTo=至
+;  Package  [drawingNumber]
+out.packageSuffix=\s標
+; p1 point:   [test]
+prm.p1Point=p1點位:\s
+; m1 point:   [test]
+prm.m1Point=m1點位:\s
+; p2 point:   [test]
+prm.p2Point=p2點位:\s
+; m2 point:   [test]
+prm.m2Point=m2點位:\s
+; Point [  [test]
+prm.point2=點位[
+; (V)View settings/(S)Select ALD file  [test]
+txt.vViewSettingsSSelect=(V)查看目前設定/(S)選取ALD檔
+; /(L)Left/(R)Right/(A)Fwd/(D)Back/(J)Set   [test]
+txt.lLeftRRightA=/(L)左側/(R)右側/(A)往前/(D)往後/(J)設定目前圖塊為
+; /(K)Set   [test]
+txt.kSetCurrentBlockTo=/(K)設定目前圖塊為
+; /(N)No alternate/(Y)Alternate/(I)Interval  [test]
+txt.nNoAlternateYAlternate=/(N)不交替/(Y)交替/(I)間距
+; /(T)Place up to/(E)Distribute evenly/(C)Replace with block   [test]
+txt.tPlaceUpToE=/(T)佈到/(E)均佈/(C)取代為圖塊
+; /(U)Undo/(X)Exit]<Enter> to place the next block:   [test]
+txt.uUndoXExitEnter=/(U)復原/(X)結束]<Enter>繼續佈下一個圖塊:\s
+; Please select the correct alignment.  [里程標示]
+msg.pleaseSelectTheCorrectAlignment=請選擇正確的線形
+; Fastener spacing rules:   [里程標示]
+txt.fastenerSpacingRules=扣件間距規則：
+; Before TC / after CT   [里程標示]
+txt.beforeTcAfterCt=TC前CT後
+;  reaction spacing is required in advance.  [里程標示]
+txt.reactionSpacingIsRequiredIn=\s需提前反應間距。
+; , only a single block will be inserted,   [里程標示]
+txt.onlyASingleBlockWill=，將只插入單一圖塊，
+; (I)Interval (M)Multiple  [里程標示]
+kw.iIntervalMMultiple=(I)間距 (M)多重
+; Interval=  [里程標示]
+prm.interval=間距=
+; , Count=  [里程標示]
+prm.count=，數量=
+; Point [(I)Interval/ (M)Multiple]:   [里程標示]
+prm.pointIIntervalMMultiple=點位[(I)間距/ (M)多重]:\s
+; Interval:  [里程標示]
+prm.interval2=間距:
+; Count=  [里程標示]
+prm.count2=數量=
+; Count:  [里程標示]
+prm.count3=數量:
+; , about to insert   [里程標示]
+txt.aboutToInsert=，即將插入
+;  blocks,   [里程標示]
+txt.blocks=個圖塊，
+; Select the text or block to rotate:   [里程標示]
+prm.selectTheTextOrBlock=選擇要轉的字或圖塊：\s
+; left side  [里程標示]
+txt.leftSide=左側
+; right side  [里程標示]
+txt.rightSide=右側
+; decreasing  [里程標示]
+txt.decreasing=減少
+; increasing  [里程標示]
+txt.increasing=增加
+; (V)View (S)SelectALD (1)Block1 (2)Block2 (L)Left (R)Right (A)Fwd (D)Back (J)Set-  [里程標示]
+kw.vViewsettingsSSelectald1=(V)查看目前設定 (S)選取ALD檔 (1)更改圖塊一 (2)更改圖塊二 (L)左側 (R)右側 (A)往前 (D)往後 (J)設定目前圖塊為
+; (K)Set-  [里程標示]
+txt.kSetcurrentblockto=(K)設定目前圖塊為
+;  (N)NoAlt (Y)Alt (I)Interval (T)PlaceTo (E)Evenly/ (C)Use-  [里程標示]
+txt.nNoalternateYAlternateI=\s(N)不交替 (Y)交替 (I)間距 (T)佈到 (E)均佈/ (C)取代為圖塊
+;  (U)Undo (X)Exit  [里程標示]
+txt.uUndoXExit=\s(U)復原 (X)結束
+; (V)View/(S)SelectALD/(1)Block1:   [里程標示]
+txt.vViewSettingsSSelect2=(V)查看目前設定/(S)選取ALD檔/(1)更改圖塊一：
+; /(2)Block2:   [里程標示]
+txt.2ChangeBlock2=/(2)更改圖塊二：
+; /(N)NoAlt/(Y)Alt/(I)Interval/(T)PlaceTo/(E)Evenly/(C)Use   [里程標示]
+txt.nNoAlternateYAlternate2=/(N)不交替/(Y)交替/(I)間距/(T)佈到/(E)均佈/(C)取代為圖塊
+; /(U)Undo/(X)Exit  [里程標示]
+txt.uUndoXExit2=/(U)復原/(X)結束
+; ]<Enter>=next:   [里程標示]
+txt.enterToPlaceTheNext=]<Enter>繼續佈下一個圖塊:\s
+; Current settings:  [里程標示]
+prm.currentSettings=目前的設定表列如下：
+; 1. Alignment file =   [里程標示]
+prm.1AlignmentFile=1.目前的線形檔=
+; .  [里程標示]
+txt.period=。
+; 2. Block 1 =   [里程標示]
+prm.2Block1=2.圖塊一=
+; ;   [里程標示]
+txt.semicolon=；
+; Block 2 =   [里程標示]
+prm.block2=圖塊二=
+; 3. Blocks are placed on the   [里程標示]
+prm.3BlocksArePlacedOn=3.圖塊佈在線形的
+; 4. Placing along the alignment in the   [里程標示]
+prm.4PlacingAlongTheAlignment=4.沿著線形往里程
+;  chainage direction.  [里程標示]
+prm.chainageDirection=的方向佈設。
+; 5. Block interval =   [里程標示]
+prm.5BlockInterval=5.圖塊的間距=
+;  m.  [里程標示]
+prm.m=公尺。
+; 6. Current block:   [里程標示]
+prm.6CurrentBlock=6.目前的圖塊為
+; 7. Blocks alternate.  [里程標示]
+prm.7BlocksAlternate=7.圖塊會交替變換。
+; 7. Blocks do not alternate.  [里程標示]
+prm.7BlocksDoNotAlternate=7.圖塊不交替變換。
+; 8. Fastener spacing rule in use: "  [里程標示]
+prm.8FastenerSpacingRuleIn=8.扣件的間距規定採用「
+; ".  [里程標示]
+prm.text=」的規定。
+; Insert blocks along alignment  [里程標示]
+msg.insertBlocksAlongAlignment=沿線形插入圖塊
+; Block name:  [里程標示]
+prm.blockName=圖塊名稱:
+; Blocks are placed on the   [里程標示]
+prm.blocksArePlacedOnThe=圖塊佈在線形的
+; Placing along the alignment in the   [里程標示]
+prm.placingAlongTheAlignmentIn=沿著線形往里程
+;  chainage direction  [里程標示]
+prm.chainageDirection2=的方向佈設
+; Blocks do not alternate  [里程標示]
+prm.blocksDoNotAlternate=圖塊不交替變換
+; Blocks alternate  [里程標示]
+prm.blocksAlternate=圖塊會交替變換
+; Point  [里程標示]
+prm.point3=點位
+; Block placed at chainage:   [里程標示]
+prm.blockPlacedAtChainage=圖塊佈設在里程：
+; . Handle=  [里程標示]
+txt.periodHandle=。Handle=
+; . Interval=  [里程標示]
+txt.interval=。間距=
+; Select an object:  [里程標示]
+prm.selectAnObject=請選取物件：
+; Select the objects in order:  [里程標示]
+prm.selectTheObjectsInOrder=請依序選取物件：
+; Select the block to update:   [里程標示]
+prm.selectTheBlockToUpdate=選擇要更新數據的圖塊：\s
+; Copy to:   [里程標示]
+prm.copyTo=複製到:\s
+; Rotation angle:   [里程標示]
+prm.rotationAngle=旋轉角:\s
+; Interval:   [里程標示]
+prm.interval3=間距:\s
+; Start position:   [里程標示]
+prm.startPosition=開始位置:\s
+; End position:   [里程標示]
+prm.endPosition=結束位置:\s
+; Reinstalling the alignment tools with the installer is recommended.  [里程標示]
+msg.reinstallingTheAlignmentToolsWith=建議以安裝程式重新安裝線形工具。
+; Style 1  [里程標示]
+lst.style1=樣式一
+; Style 2  [里程標示]
+lst.style2=樣式二
+; Style 3  [里程標示]
+lst.style3=樣式三
+; Style 4  [里程標示]
+lst.style4=樣式四
+; Style 5  [里程標示]
+lst.style5=樣式五
+; Style 6  [里程標示]
+lst.style6=樣式六
+; Depot 1  [里程標示]
+lst.depot1=機廠一
+; Depot 2  [里程標示]
+lst.depot2=機廠二
+; Depot 3  [里程標示]
+lst.depot3=機廠三
+; Depot 4  [里程標示]
+lst.depot4=機廠四
+; Depot 5  [里程標示]
+lst.depot5=機廠五
+; Depot 6  [里程標示]
+lst.depot6=機廠六
+; PC sleeper  [里程標示]
+lst.sleeperPC=PC枕
+; Timber sleeper  [里程標示]
+lst.sleeperWood=木枕
+
+[forms]
+; Captions / tips of the UserForms (Tools\DumpFormCaptions.bas writes Lang\_captured_forms.lng)
+; key: frm.<FormName>.<ControlName>.Caption | .ControlTipText | frm.<FormName>.Caption
+; ---- frmChainageMark
+frm.frmChainageMark.Caption=里程標示
+frm.frmChainageMark.CommandButton3.Caption=里程標示
+frm.frmChainageMark.CommandButton4.Caption=線形標示
+frm.frmChainageMark.TextBox5.ControlTipText=出圖比例
+frm.frmChainageMark.CommandButton5.Caption=返回
+frm.frmChainageMark.CheckBox1.Caption=線抑制
+frm.frmChainageMark.CommandButton6.Caption=前往
+frm.frmChainageMark.TextBox6.ControlTipText=前標示
+frm.frmChainageMark.TextBox7.ControlTipText=字高
+frm.frmChainageMark.Frame1.Caption=自訂里程
+frm.frmChainageMark.CommandButton7.Caption=標示
+frm.frmChainageMark.TextBox8.ControlTipText=里程
+frm.frmChainageMark.TextBox9.ControlTipText=外移距
+frm.frmChainageMark.CommandButton8.Caption=連續輸入
+frm.frmChainageMark.CommandButton9.Caption=枕木繪圖
+frm.frmChainageMark.CheckBox2.Caption=去頭
+frm.frmChainageMark.CheckBox3.Caption=去尾
+frm.frmChainageMark.CheckBox4.Caption=均佈
+frm.frmChainageMark.TextBox10.ControlTipText=指定根數
+frm.frmChainageMark.TextBox11.ControlTipText=指定間距
+frm.frmChainageMark.Frame2.Caption=排枕木
+frm.frmChainageMark.CommandButton14.Caption=標50米
+frm.frmChainageMark.CommandButton16.Caption=PVI標示
+frm.frmChainageMark.Frame3.Caption=沿線形插入圖塊
+frm.frmChainageMark.CommandButton17.Caption=插入
+frm.frmChainageMark.CommandButton18.Caption=編輯零件串列
+frm.frmChainageMark.CommandButton19.Caption=沿線轉
+frm.frmChainageMark.CommandButton20.Caption=沿線形插入圖塊
+frm.frmChainageMark.OptionButton1.Caption=使用站間里程
+frm.frmChainageMark.OptionButton2.Caption=使用連續里程
+frm.frmChainageMark.CommandButton21.Caption=更新圖塊數據
+frm.frmChainageMark.CommandButton22.Caption=蒐集圖塊
+frm.frmChainageMark.CommandButton24.Caption=切版
+; ---- UserForm2
+frm.UserForm2.Caption=線形資料輸出
+frm.UserForm2.CommandButton1.Caption=輸出
+frm.UserForm2.Frame1.Caption=垂直線形
+frm.UserForm2.Frame2.Caption=水平線形
+frm.UserForm2.CommandButton2.Caption=輸出
+frm.UserForm2.CommandButton3.Caption=標示
+frm.UserForm2.CommandButton4.Caption=比對輸出
+; ---- drawingNumber
+frm.drawingNumber.Caption=圖號
+frm.drawingNumber.Label1.Caption=標號
+frm.drawingNumber.Label2.Caption=標號
+frm.drawingNumber.Label4.Caption=圖號前置字元
+frm.drawingNumber.Label5.Caption=起始圖號
+frm.drawingNumber.Label6.Caption=結束圖號
+frm.drawingNumber.Label7.Caption=繪圖
+frm.drawingNumber.Label8.Caption=設計
+frm.drawingNumber.Label9.Caption=校核
+frm.drawingNumber.Label10.Caption=核准
+frm.drawingNumber.Label11.Caption=比例
+frm.drawingNumber.Label12.Caption=日期
+frm.drawingNumber.Label13.Caption=列印日期
+frm.drawingNumber.Label14.Caption=起始里程
+frm.drawingNumber.Label15.Caption=增量
+frm.drawingNumber.CommandButton1.Caption=改
+frm.drawingNumber.CommandButton2.Caption=改
+frm.drawingNumber.CommandButton3.Caption=改
+frm.drawingNumber.CommandButton4.Caption=改
+frm.drawingNumber.CommandButton5.Caption=改
+frm.drawingNumber.CommandButton6.Caption=改
+frm.drawingNumber.CommandButton7.Caption=改
+frm.drawingNumber.CommandButton8.Caption=改
+frm.drawingNumber.CommandButton9.Caption=改
+frm.drawingNumber.CommandButton10.Caption=改
+frm.drawingNumber.Frame1.Caption=圖號
+frm.drawingNumber.Frame2.Caption=里程範圍(次要圖名)
+frm.drawingNumber.Label16.Caption=中文圖名
+frm.drawingNumber.Label17.Caption=英文圖名
+frm.drawingNumber.Label18.Caption=起始張數
+frm.drawingNumber.Label19.Caption=總圖數
+frm.drawingNumber.CommandButton11.Caption=改
+frm.drawingNumber.Frame3.Caption=主要圖名
+frm.drawingNumber.CommandButton12.Caption=改
+frm.drawingNumber.Label20.Caption=版次
+; ---- CutFrame
+frm.CutFrame.Caption=切圖框 1.0
+frm.CutFrame.CommandButton1.Caption=切圖框
+; ---- CreateAlignmentCurve
+frm.CreateAlignmentCurve.Label2.Caption=終點半徑
+frm.CreateAlignmentCurve.CommandButton1.Caption=繪製
+frm.CreateAlignmentCurve.Label3.Caption=曲線全長
+frm.CreateAlignmentCurve.Label4.Caption=終點弧長
+frm.CreateAlignmentCurve.Label6.Caption=曲線半徑
+frm.CreateAlignmentCurve.CommandButton2.Caption=繪製
+frm.CreateAlignmentCurve.Frame1.Caption=緩和曲線
+frm.CreateAlignmentCurve.Frame2.Caption=曲線
+frm.CreateAlignmentCurve.Frame3.Caption=直線
+frm.CreateAlignmentCurve.Label7.Caption=直線長度
+frm.CreateAlignmentCurve.CommandButton3.Caption=繪製
+frm.CreateAlignmentCurve.Label8.Caption=曲線長度
+frm.CreateAlignmentCurve.CheckBox1.Caption=方位角反向
+; ---- ReverseCurve
+frm.ReverseCurve.Caption=反向曲線
+frm.ReverseCurve.TextBox1.ControlTipText=導入緩和曲線長
+frm.ReverseCurve.TextBox2.ControlTipText=導出緩和曲線長
+frm.ReverseCurve.TextBox3.ControlTipText=曲線半徑
+frm.ReverseCurve.Label1.Caption=導入緩和曲線長：
+frm.ReverseCurve.Label1.ControlTipText=導入緩和曲線長
+frm.ReverseCurve.Label5.Caption=曲線半徑：
+frm.ReverseCurve.Label5.ControlTipText=曲線半徑
+frm.ReverseCurve.Label6.Caption=導出緩和曲線長：
+frm.ReverseCurve.Label6.ControlTipText=導出緩和曲線長
+frm.ReverseCurve.Label7.Caption=單位：公尺
+frm.ReverseCurve.ComboBox1.ControlTipText=緩和曲線種類
+frm.ReverseCurve.ComboBox2.ControlTipText=緩和曲線種類
+frm.ReverseCurve.Label8.Caption=緩和曲線種類
+frm.ReverseCurve.CommandButton1.Caption=套用
+frm.ReverseCurve.Frame1.Caption=增減量
+frm.ReverseCurve.Label9.ControlTipText=導出緩和曲線長
+frm.ReverseCurve.Label10.ControlTipText=導出緩和曲線長
+frm.ReverseCurve.Label11.ControlTipText=導出緩和曲線長
+frm.ReverseCurve.TextBox4.ControlTipText=曲線半徑
+frm.ReverseCurve.Label12.ControlTipText=導出緩和曲線長
+frm.ReverseCurve.TextBox5.ControlTipText=導入緩和曲線長
+frm.ReverseCurve.Label13.Caption=導入緩和曲線長：
+frm.ReverseCurve.Label13.ControlTipText=導入緩和曲線長
+frm.ReverseCurve.Label14.Caption=導出緩和曲線長：
+frm.ReverseCurve.Label14.ControlTipText=導出緩和曲線長
+frm.ReverseCurve.TextBox6.ControlTipText=導出緩和曲線長
+frm.ReverseCurve.Label15.Caption=曲線半徑：
+frm.ReverseCurve.Label15.ControlTipText=曲線半徑
+frm.ReverseCurve.TextBox7.ControlTipText=曲線半徑
+frm.ReverseCurve.ComboBox3.ControlTipText=緩和曲線種類
+frm.ReverseCurve.ComboBox4.ControlTipText=緩和曲線種類
+frm.ReverseCurve.TextBox8.ControlTipText=曲線半徑
+frm.ReverseCurve.Label19.ControlTipText=導出緩和曲線長
+frm.ReverseCurve.Label16.ControlTipText=導出緩和曲線長
+frm.ReverseCurve.Label17.ControlTipText=導出緩和曲線長
+frm.ReverseCurve.Label18.ControlTipText=導出緩和曲線長
+frm.ReverseCurve.Label20.ControlTipText=導出緩和曲線長
+frm.ReverseCurve.Label21.Caption=中間線平移量：
+frm.ReverseCurve.Label21.ControlTipText=中間線平移量
+; ---- ModifyMainlineDwg
+frm.ModifyMainlineDwg.Caption=修改高鐵主線圖
+frm.ModifyMainlineDwg.Frame1.Caption=列印
+frm.ModifyMainlineDwg.Label1.Caption=從第
+frm.ModifyMainlineDwg.CommandButton10.Caption=開始修改
+frm.ModifyMainlineDwg.Label2.Caption=個檔
+frm.ModifyMainlineDwg.CommandButton3.Caption=清除全部
+frm.ModifyMainlineDwg.CommandButton2.Caption=清除
+frm.ModifyMainlineDwg.CommandButton12.Caption=儲存清單
+frm.ModifyMainlineDwg.CommandButton8.Caption=載入清單
+frm.ModifyMainlineDwg.CommandButton1.Caption=加入檔案
+frm.ModifyMainlineDwg.CommandButton13.Caption=本圖修改
+frm.ModifyMainlineDwg.CommandButton14.Caption=本圖v修改
+frm.ModifyMainlineDwg.CommandButton15.Caption=DU463-465(單)
+frm.ModifyMainlineDwg.CommandButton16.Caption=DU463-465(多)
+frm.ModifyMainlineDwg.CommandButton17.Caption=DU480-488(單)
+frm.ModifyMainlineDwg.CommandButton18.Caption=DU480-488(多)
+; ---- CreatePlanProfile
+frm.CreatePlanProfile.Label1.Caption=水平線形檔
+frm.CreatePlanProfile.Label2.Caption=垂直線形檔
+frm.CreatePlanProfile.Label3.Caption=起始里程
+frm.CreatePlanProfile.Label4.Caption=每頁長度
+frm.CreatePlanProfile.Label5.Caption=頁數
+frm.CreatePlanProfile.CommandButton3.Caption=開始繪製
+frm.CreatePlanProfile.Label6.Caption=縱面高長比
+frm.CreatePlanProfile.Label7.Caption=圖紙空間1單位=
+frm.CreatePlanProfile.CommandButton4.Caption=簡圖
+; ---- AdjustLineAngle
+frm.AdjustLineAngle.Caption=調整直線方位角
+frm.AdjustLineAngle.Frame1.Caption=增減量
+frm.AdjustLineAngle.CommandButton4.Caption=選取直線
+frm.AdjustLineAngle.Label1.Caption=方位角:
+; ---- CurveDataInput
+frm.CurveDataInput.Caption=輸入曲線資料
+frm.CurveDataInput.TextBox1.ControlTipText=導入緩和曲線長
+frm.CurveDataInput.TextBox2.ControlTipText=導出緩和曲線長
+frm.CurveDataInput.TextBox3.ControlTipText=曲線半徑
+frm.CurveDataInput.Label1.Caption=導入緩和曲線長：
+frm.CurveDataInput.Label1.ControlTipText=導入緩和曲線長
+frm.CurveDataInput.Label5.Caption=曲線半徑：
+frm.CurveDataInput.Label5.ControlTipText=曲線半徑
+frm.CurveDataInput.Label6.Caption=導出緩和曲線長：
+frm.CurveDataInput.Label6.ControlTipText=導出緩和曲線長
+frm.CurveDataInput.Label7.Caption=單位：公尺
+frm.CurveDataInput.ComboBox1.ControlTipText=緩和曲線種類
+frm.CurveDataInput.ComboBox2.ControlTipText=緩和曲線種類
+frm.CurveDataInput.Label8.Caption=緩和曲線種類
+frm.CurveDataInput.CommandButton1.Caption=套用
+frm.CurveDataInput.Frame1.Caption=增減量
+frm.CurveDataInput.Label9.ControlTipText=導出緩和曲線長
+frm.CurveDataInput.Label10.ControlTipText=導出緩和曲線長
+frm.CurveDataInput.Label11.ControlTipText=導出緩和曲線長
+frm.CurveDataInput.TextBox4.ControlTipText=曲線半徑
+frm.CurveDataInput.Label12.ControlTipText=導出緩和曲線長
+frm.CurveDataInput.CommandButton8.Caption=測試
+; ---- DwgCheckForm
+frm.DwgCheckForm.Caption=圖檔檢查
+frm.DwgCheckForm.CommandButton1.Caption=加入檔案
+frm.DwgCheckForm.CommandButton2.Caption=清除
+frm.DwgCheckForm.CommandButton3.Caption=清除全部
+frm.DwgCheckForm.CommandButton4.Caption=開始檢查
+frm.DwgCheckForm.CommandButton5.Caption=刪除0層圖元
+frm.DwgCheckForm.CommandButton8.Caption=載入清單
+frm.DwgCheckForm.CommandButton9.Caption=檔案版本
+frm.DwgCheckForm.CommandButton10.Caption=開始列印
+frm.DwgCheckForm.Label1.Caption=從第
+frm.DwgCheckForm.Label2.Caption=個檔
+frm.DwgCheckForm.Frame1.Caption=列印
+frm.DwgCheckForm.CommandButton12.Caption=儲存清單
+frm.DwgCheckForm.Frame2.Caption=圖層名稱轉換
+frm.DwgCheckForm.CommandButton16.Caption=輸出圖層名稱
+frm.DwgCheckForm.CommandButton17.Caption=變更此圖之圖層名稱
+frm.DwgCheckForm.CommandButton18.Caption=整批變更圖層名稱
+frm.DwgCheckForm.CommandButton19.Caption=改成A2
+frm.DwgCheckForm.CommandButton23.Caption=取代文字
+frm.DwgCheckForm.CommandButton24.Caption=圖塊代換
+frm.DwgCheckForm.CommandButton25.Caption=Ansaldo圖號+1
+frm.DwgCheckForm.CommandButton26.Caption=全圖號+1(新)
+frm.DwgCheckForm.Frame3.Caption=CF611圖號
+frm.DwgCheckForm.CommandButton27.Caption=全圖號+1
+frm.DwgCheckForm.CommandButton28.Caption=列Xref
+frm.DwgCheckForm.CommandButton29.Caption=產生配置
+frm.DwgCheckForm.CommandButton30.Caption=刪除配置
+frm.DwgCheckForm.CommandButton32.Caption=Senyeh圖號+1
+frm.DwgCheckForm.CommandButton33.Caption=配置分檔
+frm.DwgCheckForm.Frame4.Caption=修改機
+frm.DwgCheckForm.Frame4.ControlTipText=請先開啟檔案Program\\Modifier.xlsx
+frm.DwgCheckForm.CommandButton34.Caption=開始
+frm.DwgCheckForm.CommandButton35.Caption=*.dwg列表
+frm.DwgCheckForm.CommandButton35.ControlTipText=列出*.dwg
+frm.DwgCheckForm.Label4.Caption=資料夾：
+frm.DwgCheckForm.TextBox3.ControlTipText=檔名字首
+frm.DwgCheckForm.CheckBox1.Caption=圖關閉前存檔
+; ---- UserForm5
+frm.UserForm5.CommandButton1.Caption=加入檔案
+frm.UserForm5.CommandButton2.Caption=開始列印
+; ---- SpaceEditor
+frm.SpaceEditor.Caption=基鈑間距編輯器

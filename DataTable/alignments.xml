@@ -1,0 +1,90 @@
+<Alignments>
+	<Alignment name="Y06DH.ALD" length="1552.41751" staStart="0" desc="">
+		<CoordGeom>
+			<Line dir="178.695545833333" length="57.70926">
+				<Start>2763988.0376 304741.26852</Start>
+				<End>2763989.35135 304683.57422</End>
+			</Line>
+			<Spiral length="20" spiType="clothoid">
+				<Start>2763989.35135 304683.57422</Start>
+				<End>2763989.77333 304663.57869</End>
+			</Spiral>
+			<Curve rot="ccw" crvType="arc" delta="0.88950437186911" dirStart="178.982024722222" dirEnd="179.871529166667" length="31.04956" radius="2000">
+				<Start>2763989.77333 304663.57869</Start>
+				<End>2763990.08396 304632.53099</End>
+			</Curve>
+			<Spiral length="20" spiType="clothoid">
+				<Start>2763990.08396 304632.53099</Start>
+				<End>2763990.06214 304612.53103</End>
+			</Spiral>
+			<Line dir="180.158008333333" length="370.63575">
+				<Start>2763990.06214 304612.53103</Start>
+				<End>2763989.04001 304241.89669</End>
+			</Line>
+			<Spiral length="20.000000000000" spiType="clothoid">
+				<Start>2763989.04001 304241.89669</Start>
+				<End>2763988.9293 304221.89706</End>
+			</Spiral>
+			<Curve rot="ccw" crvType="arc" delta="2.89190372584381" dirStart="180.635473055556" dirEnd="183.527376944444" length="60.567889999999" radius="1200">
+				<Start>2763988.9293 304221.89706</Start>
+				<End>2763986.72973 304161.37556</End>
+			</Curve>
+			<Spiral length="20" spiType="clothoid">
+				<Start>2763986.72973 304161.37556</Start>
+				<End>2763985.38834 304141.42065</End>
+			</Spiral>
+			<Line dir="184.004841666667" length="201.85431">
+				<Start>2763985.38834 304141.42065</Start>
+				<End>2763971.29068 303940.05924</End>
+			</Line>
+			<Spiral length="15" spiType="clothoid">
+				<Start>2763971.29068 303940.05924</Start>
+				<End>2763970.17859 303925.10063</End>
+			</Spiral>
+			<Curve rot="ccw" crvType="arc" delta="1.77814586929875" dirStart="184.745735277778" dirEnd="186.523881111111" length="18.00001" radius="580">
+				<Start>2763970.17859 303925.10063</Start>
+				<End>2763968.41128 303907.18832</End>
+			</Curve>
+			<Spiral length="15" spiType="clothoid">
+				<Start>2763968.41128 303907.18832</Start>
+				<End>2763966.57863 303892.3008</End>
+			</Spiral>
+			<Line dir="187.264775" length="15.79348">
+				<Start>2763966.57863 303892.3008</Start>
+				<End>2763964.58147 303876.63411</End>
+			</Line>
+			<Spiral length="20" spiType="clothoid">
+				<Start>2763964.58147 303876.63411</Start>
+				<End>2763962.18473 303856.7786</End>
+			</Spiral>
+			<Curve rot="cw" crvType="arc" delta="1.7925672170022" dirStart="186.118859166667" dirEnd="184.326291666667" length="15.6431" radius="500">
+				<Start>2763962.18473 303856.7786</Start>
+				<End>2763960.76088 303841.20107</End>
+			</Curve>
+			<Spiral length="20" spiType="clothoid">
+				<Start>2763960.76088 303841.20107</Start>
+				<End>2763959.51821 303821.24007</End>
+			</Spiral>
+			<Line dir="183.180376111111" length="199.98939">
+				<Start>2763959.51821 303821.24007</Start>
+				<End>2763948.42289 303621.5587</End>
+			</Line>
+			<Spiral length="70" spiType="clothoid">
+				<Start>2763948.42289 303621.5587</Start>
+				<End>2763948.61933 303551.65421</End>
+			</Spiral>
+			<Curve rot="cw" crvType="arc" delta="24.5888390118723" dirStart="173.153614722222" dirEnd="148.564774444444" length="85.831240000000" radius="200">
+				<Start>2763948.61933 303551.65421</Start>
+				<End>2763976.54714 303471.18891</End>
+			</Curve>
+			<Spiral length="70" spiType="clothoid">
+				<Start>2763976.54714 303471.18891</Start>
+				<End>2764019.70066 303416.19391</End>
+			</Spiral>
+			<Line dir="138.538013055556" length="205.34352">
+				<Start>2764019.70066 303416.19391</Start>
+				<End>2764155.66333 303262.31047</End>
+			</Line>
+			</CoordGeom>
+	</Alignment>
+</Alignments>

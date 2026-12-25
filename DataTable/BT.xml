@@ -1,0 +1,76 @@
+<?xml version="1.0"?>
+<LandXML xmlns="http://www.landxml.org/schema/LandXML-1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.landxml.org/schema/LandXML-1.2 http://www.landxml.org/schema/LandXML-1.2/LandXML-1.2.xsd" date="2014-12-02" time="14:32:13" version="1.2" language="English" readOnly="false">
+	<Units>
+		<Metric areaUnit="squareMeter" linearUnit="meter" volumeUnit="cubicMeter" temperatureUnit="celsius" pressureUnit="milliBars" diameterUnit="millimeter" angularUnit="decimal degrees" directionUnit="decimal degrees"></Metric>
+	</Units>
+	<Project name="D:\Tsao\C3D tutorial\BT.dwg"></Project>
+	<Application name="AutoCAD Civil 3D" desc="Civil 3D" manufacturer="Autodesk, Inc." version="2014" manufacturerURL="www.autodesk.com/civil" timeStamp="2014-12-02T14:32:13"></Application>
+	<Alignments name="">
+		<Alignment name="P101H.ALD" length="329.773572343121" staStart="1788.039870000017" desc="">
+			<CoordGeom>
+				<Curve rot="ccw" chord="23.09454385982" crvType="arc" delta="9.462320170015" dirEnd="50.176628210084" dirStart="40.714308040069" external="0.478656085919" length="23.120809848319" midOrd="0.477025150267" radius="139.999999939878" tangent="11.58675172982">
+					<Start>2768475.1921600001 290476.37318</Start>
+					<Center>2768581.3081656112 290385.05290111125</Center>
+					<End>2768491.6489400002 290492.57602999994</End>
+					<PI>2768482.7500557131 290485.15560722927</PI>
+				</Curve>
+				<Curve rot="ccw" chord="13.648580910398" crvType="arc" delta="5.587972122267" dirEnd="55.76455009871" dirStart="50.176577976443" external="0.166621773834" length="13.653991691352" midOrd="0.166423703743" radius="140.000000054357" tangent="6.832412422202">
+					<Start>2768491.6489400002 290492.57603</Start>
+					<Center>2768581.3082599547 290385.05297963152</Center>
+					<End>2768502.5449600001 290500.79554999998</End>
+					<PI>2768496.8963816054 290496.95166893693</PI>
+				</Curve>
+				<Line dir="55.764585271668" length="59.692572662156">
+					<Start>2768502.5449600001 290500.79554999998</Start>
+					<End>2768551.8947791099 290534.37826258934</End>
+				</Line>
+				<Curve rot="cw" chord="61.095631016765" crvType="arc" delta="25.206509865455" dirEnd="30.558075406214" dirStart="55.764585271668" external="3.45667938322" length="61.591122617186" midOrd="3.373388508171" radius="140.000000010864" tangent="31.30205839454">
+					<Start>2768551.8947791099 290534.37826258934</Start>
+					<Center>2768473.1315502324 290650.12088127335</Center>
+					<End>2768593.6875485242 290578.94327750022</End>
+					<PI>2768577.773223456 290551.98862822837</PI>
+				</Curve>
+				<Line dir="30.558075406228" length="171.715075524109">
+					<Start>2768593.6875485242 290578.94327750022</Start>
+					<End>2768680.9894599998 290726.80958</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="P101H.ALD">
+				<ProfAlign name="配置 (3)">
+					<PVI>1760. 97.</PVI>
+					<ParaCurve length="38.766838850751">1805. 98.</ParaCurve>
+					<ParaCurve length="32.616285351629">1865. 97.</ParaCurve>
+					<ParaCurve length="87.567481644024">1930. 98.</ParaCurve>
+					<ParaCurve length="92.208901197489">2035. 97.</ParaCurve>
+					<PVI>2140. 97.</PVI>
+				</ProfAlign>
+			</Profile>
+		</Alignment>
+		<Alignment name="P102H.ALD" length="244.950176798844" staStart="1857.269670000678" desc="">
+			<CoordGeom>
+				<Curve rot="cw" chord="23.094541720007" crvType="arc" delta="9.462319288712" dirEnd="46.302243706387" dirStart="55.764562995099" external="0.478655996633" length="23.120807701175" midOrd="0.477025061588" radius="139.999999977937" tangent="11.58675064888">
+					<Start>2768529.3765799999 290519.05455</Start>
+					<Center>2768450.6133061405 290634.79713803373</Center>
+					<End>2768547.3328800001 290533.57795000001</End>
+					<PI>2768538.9557264801 290525.57319581875</PI>
+				</Curve>
+				<Curve rot="cw" chord="38.349376526663" crvType="arc" delta="15.744183195538" dirEnd="30.558074028748" dirStart="46.302257224286" external="1.331869980179" length="38.470296872375" midOrd="1.319318829158" radius="140.000000001723" tangent="19.357103918167">
+					<Start>2768547.3328800001 290533.57795000001</Start>
+					<Center>2768450.6133300047 290634.7971608701</Center>
+					<End>2768571.1693299999 290563.61955999996</End>
+					<PI>2768561.3279570239 290546.95088128682</PI>
+				</Curve>
+				<Line dir="30.558078023965" length="183.359072225294">
+					<Start>2768571.1693299999 290563.61956000002</Start>
+					<End>2768664.3911899999 290721.51267000003</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="P102H.ALD">
+				<ProfAlign name="配置 (5)">
+					<PVI>1820. 97.</PVI>
+					<PVI>2140. 97.</PVI>
+				</ProfAlign>
+			</Profile>
+		</Alignment>
+	</Alignments>
+</LandXML>

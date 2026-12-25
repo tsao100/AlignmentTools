@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+	<Document>
+		<name>車站</name>
+		<Style id="icon-1626-0288D1-labelson-nodesc">
+			<IconStyle>
+				<color>ffd18802</color>
+				<scale>1</scale>
+				<Icon>
+					<href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+				</Icon>
+			</IconStyle>
+			<BalloonStyle>
+				<text><![CDATA[<h3>$[name]</h3>]]></text>
+			</BalloonStyle>
+		</Style>
+		<Placemark>
+			<name>G02 NNNNNN</name>
+			<styleUrl>#icon-1626-0288D1-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>121.289484229354000,24.937388691224100,0</coordinates>
+			</Point>
+		</Placemark>
+	</Document>
+</kml>
