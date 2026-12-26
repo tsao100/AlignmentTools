@@ -1,3 +1,3 @@
-version	2026/12/26 14:00:58
-manifest	5f7d6c5a870c07c1931d22674d8403eac017b94eb61483791efb0ea9a914da6a
-note	自動比對有變動的檔案, 發佈更新通知
+version	2026/12/26 14:34:15
+manifest	285c68e53d52c9b9ac04617852de628b3a508cbbce5d89c354da00b7ad100c41
+note	Tool.lsp fix.

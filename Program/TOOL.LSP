@@ -110,9 +110,10 @@
 (LM:SFSP+ (list (strcat (AL:Root) "\\Fonts"))) ;add font path
 (if (= (getvar 'TRUSTEDPATHS) "")
   (setvar 'TRUSTEDPATHS (strcat (AL:Root) "\\Program;" (AL:Root) "\\Program\\SuperTools;" (AL:Root) "\\Program\\AutoCAD 2014"))) ;add trusted path
-(command "-vbarun" "UpdateALDPro")
+(command "-vbarun" "CheckGitHubUpdate")
 (if (and (= (substr (getvar "ACADVER") 1 4) "19.1") (/= (getenv "USERNAME") "jack.tsao"))
-	(command "-vbarun" "setup")
+	;(command "-vbarun" "setup")
+  (princ "Ribbon Tools instead")
   (princ "Ribbon Tools instead")
 )
 ;(command "-qnew")
