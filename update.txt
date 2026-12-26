@@ -1,3 +1,3 @@
-version	2026/12/26 14:38:41
-manifest	fa91ea6e53ce84bbdbeaf3ada0ee0a4094fe59b2d254c673f2a57e0a6f668054
-note	Fix G18UV.ALD
+version	2026/12/26 14:46:23
+manifest	df67428a847317e73563fc89826e0753a98f02a3b93b544098d0d613d29fae22
+note	Fix G00DV.ALD
