@@ -1,3 +1,4 @@
-version	2026/12/26 14:46:23
-manifest	df67428a847317e73563fc89826e0753a98f02a3b93b544098d0d613d29fae22
-note	Fix G00DV.ALD
+version	2026/12/26 16:30:00
+manifest	e038756aaded274fe77f811b32c199e1231e831e1153ade4c541a122c2bfb6b8
+note	更換 ProgramUpdate.exe
+log	2026/12/26 16:30:00	更換 ProgramUpdate.exe
