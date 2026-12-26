@@ -1,6 +1,7 @@
-version	2026/12/26 17:05:59
-manifest	b55743ed5b113ae8849f4774aa5b94a162602b813ff7a6ded9a03199cfd62ec8
-note	G00UV.ALD test2
+version	2026/12/26 17:09:03
+manifest	fddcad19b56b47c715daf56123ec2bad5c8b88beffceeb3614ce50e1aec66292
+note	G32DV.ALD fix
+log	2026/12/26 17:09:03	G32DV.ALD fix
 log	2026/12/26 17:05:59	G00UV.ALD test2
 log	2026/12/26 16:41:33	G00UV.ALD test
 log	2026/12/26 16:32:47	Fix G00UV.ALD
