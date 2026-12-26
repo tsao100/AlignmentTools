@@ -1,5 +1,6 @@
-version	2026/12/26 16:32:47
-manifest	4fcfd08396d01fe3a9a4de0679f3fa8ce83984b70cf3b272bed69730740dcc5f
-note	Fix G00UV.ALD
+version	2026/12/26 16:41:33
+manifest	469782c16e3a541b073858e9aa3a5655dda53285d4f4fa3135b6f5fba068041b
+note	G00UV.ALD test
+log	2026/12/26 16:41:33	G00UV.ALD test
 log	2026/12/26 16:32:47	Fix G00UV.ALD
 log	2026/12/26 16:30:00	更換 ProgramUpdate.exe
