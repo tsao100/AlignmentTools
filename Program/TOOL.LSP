@@ -111,10 +111,10 @@
 (if (= (getvar 'TRUSTEDPATHS) "")
   (setvar 'TRUSTEDPATHS (strcat (AL:Root) "\\Program;" (AL:Root) "\\Program\\SuperTools;" (AL:Root) "\\Program\\AutoCAD 2014"))) ;add trusted path
 (command "-vbarun" "CheckGitHubUpdate")
-(if (and (= (substr (getvar "ACADVER") 1 4) "19.1") (/= (getenv "USERNAME") "jack.tsao"))
+(if (= (substr (getvar "ACADVER") 1 4) "19.1")
 	;(command "-vbarun" "setup")
-  (princ "Ribbon Tools instead")
-  (princ "Ribbon Tools instead")
+  (princ "Ribbon Tools instead.\n")
+  (princ "Ribbon Tools may not supported.\n")
 )
 ;(command "-qnew")
 (if (/= (getvar "acadver") "19.1s (LMS Tech)") (setvar "startmode" '0))

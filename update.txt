@@ -1,6 +1,7 @@
-version	2026/12/26 17:09:03
-manifest	fddcad19b56b47c715daf56123ec2bad5c8b88beffceeb3614ce50e1aec66292
-note	G32DV.ALD fix
+version	2026/12/26 17:25:37
+manifest	0b2aa5ef41b212dac34afc5b79fd710a90466dbed749750f83b83eed44ee70ff
+note	Tool.lsp update.
+log	2026/12/26 17:25:37	Tool.lsp update.
 log	2026/12/26 17:09:03	G32DV.ALD fix
 log	2026/12/26 17:05:59	G00UV.ALD test2
 log	2026/12/26 16:41:33	G00UV.ALD test
