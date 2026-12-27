@@ -1,6 +1,7 @@
-version	2026/12/26 17:25:37
-manifest	0b2aa5ef41b212dac34afc5b79fd710a90466dbed749750f83b83eed44ee70ff
-note	Tool.lsp update.
+version	2026/12/27 14:22:19
+manifest	ebe775fc11d727a45bc7ec981e968520a6327aafbfbb3bcb51dee75840db9a8f
+note	Ribbon Visable.
+log	2026/12/27 14:22:19	Ribbon Visable.
 log	2026/12/26 17:25:37	Tool.lsp update.
 log	2026/12/26 17:09:03	G32DV.ALD fix
 log	2026/12/26 17:05:59	G00UV.ALD test2
