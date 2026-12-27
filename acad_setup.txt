@@ -1,0 +1,13 @@
+# startup = AutoCAD startup suite (load order)   trusted = trusted paths
+# Paths are relative to the AlignmentTools folder. Publish to apply on all PCs.
+startup Program/AutoCAD 2014/AlignmentTools.DVB
+startup Program/TOOL.LSP
+startup Program/SuperTools.lsp
+startup Program/Reference.lsp
+startup Program/FuLisp.lsp
+startup Program/ALToolBarSetup.lsp
+trusted Program
+trusted Program/AutoCAD 2014
+trusted Program/I18n
+trusted Program/Lang
+trusted Program/SuperTools
