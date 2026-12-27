@@ -1,6 +1,7 @@
-version	2026/12/27 20:27:50
-manifest	168e67b521644a685a4ca7ce9f6f3a9565d210bb22dc771fbf58b949d07a40a3
-note	線形工具列擺入功能區。
+version	2026/12/27 20:57:56
+manifest	a04b46c055cc650ec7b8b1848b6e4defacbc7d2ba88fc966f6cbdcef219eb209
+note	AutoCAD工作區佈置：關鍵三步。
+log	2026/12/27 20:57:56	AutoCAD工作區佈置：關鍵三步。
 log	2026/12/27 20:27:50	線形工具列擺入功能區。
 log	2026/12/27 15:42:58	新增 1、修改 0、移除 0 個檔案
 log	2026/12/27 15:22:25	新增 0、修改 1、移除 0 個檔案
