@@ -1,6 +1,7 @@
-version	2026/12/27 14:22:19
-manifest	ebe775fc11d727a45bc7ec981e968520a6327aafbfbb3bcb51dee75840db9a8f
-note	Ribbon Visable.
+version	2026/12/27 15:22:25
+manifest	9973398f519abe976abedcde6a27f65300c921e011aafc86a7e31c9c0017cd01
+note	新增 0、修改 1、移除 0 個檔案
+log	2026/12/27 15:22:25	新增 0、修改 1、移除 0 個檔案
 log	2026/12/27 14:22:19	Ribbon Visable.
 log	2026/12/26 17:25:37	Tool.lsp update.
 log	2026/12/26 17:09:03	G32DV.ALD fix
