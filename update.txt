@@ -1,6 +1,7 @@
-version	2026/12/28 12:40:37
-manifest	af1dd2fe527561ed1b9073aff9223202c4bcaf5a50b264558215a80d75b06f91
-note	Independent from Office, Excel, VBE
+version	2026/12/28 22:21:29
+manifest	3bc347d92cfd11badc9e28c1ed2b7b7e3b1bf4b5fe29b4064ae56b4deb8ef7b1
+note	2DTOOLS icon fix.
+log	2026/12/28 22:21:29	2DTOOLS icon fix.
 log	2026/12/28 12:40:37	Independent from Office, Excel, VBE
 log	2026/12/27 21:25:24	新增 0、修改 1、移除 0 個檔案
 log	2026/12/27 20:57:56	AutoCAD工作區佈置：關鍵三步。
