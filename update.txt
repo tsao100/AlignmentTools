@@ -1,6 +1,7 @@
-version	2026/12/29 13:50:49
-manifest	197fb95039f863103f129c2a5baecc84d1e8a55882400705689a6a8b32c39d1f
-note	Remove *.mnr
+version	2026/12/29 14:41:40
+manifest	a9ae89b852996c91443a56f632f24b98487851cb9c7e4cc42a3ca46248c4a069
+note	線形工具列圖示重繪
+log	2026/12/29 14:41:40	線形工具列圖示重繪
 log	2026/12/29 13:50:49	Remove *.mnr
 log	2026/12/29 13:32:03	i18n of FU lisp.
 log	2026/12/28 22:21:29	2DTOOLS icon fix.
