@@ -1,27 +1,32 @@
+(if (not AL:T)
+  (load (strcat (cond ((vl-registry-read "HKEY_CURRENT_USER\\SOFTWARE\\VB and VBA Program Settings\\AlignmentTools\\AppData" "Path")) ("D:")) "\\AlignmentTools\\Program\\I18n\\I18n.lsp") "")
+) ;i18n: language engine (AL:T)
+(vl-load-com)
+
 (defun c:ProcessOptions (/ option)
 
   (setq option T)
   (while option
-    (initget 128 "[弧(A) 半寬(H) 長度(L) 退回(U) 寬度(W) 結束(X)]")
-    (if (null (setq option (getkword "\nEnter an option:\n[弧(A)/半寬(H)/長度(L)/退回(U)/寬度(W)/結束(X)]<Enter>")))
+    (initget 128 (AL:T "txt.arcAHalfwidthHLength"))
+    (if (null (setq option (getkword (AL:T "prm.enterAnOptionArcA"))))
       (setq option "Enter")
     )
     (setq option (strcase option))
     (cond ;根據選擇執行相應的程式。
       ((equal option "A")
-      (princ "\nYou selected Option1. Performing action A...\n"))
+      (princ (AL:T "msg.youSelectedAPerformingAction")))
       ((equal option "H")
-      (princ "\nYou selected Option2. Performing action H...\n"))
+      (princ (AL:T "msg.youSelectedHPerformingAction")))
       ((equal option "L")
-      (princ "\nYou selected Option3. Performing action L...\n"))
+      (princ (AL:T "msg.youSelectedLPerformingAction")))
       ((equal option "U")
-      (princ "\nYou selected Option3. Performing action U...\n"))
+      (princ (AL:T "msg.youSelectedUPerformingAction")))
       ((equal option "W")
-      (princ "\nYou selected Option3. Performing action W...\n"))
+      (princ (AL:T "msg.youSelectedWPerformingAction")))
       ((equal option "X")
       (setq option 'nil))
       (t
-      (princ "\nYou selected Enter. Performing action next...\n")))
+      (princ (AL:T "msg.youSelectedEnterPerformingNext"))))
     
   )
   (princ)
@@ -46,13 +51,13 @@
 
 (vl-load-com)
 (defun c:pLen () ;polyline-length
-  (setq pline (entsel "\nSelect a polyline: "))
+  (setq pline (entsel (AL:T "prm.selectAPolyline")))
   (if (and pline (setq pline (vlax-ename->vla-object (car pline))))
     (progn
       (setq len (vla-get-length pline))
-      (princ (strcat "\nLength of the selected polyline: " (rtos len 2 3)))
+      (princ (strcat (AL:T "msg.lengthOfTheSelectedPolyline") (rtos len 2 3)))
     )
-    (princ "\nInvalid selection. Please select a polyline.")
+    (princ (AL:T "msg.invalidSelectionPleaseSelectA"))
   )
   (princ)
 )
@@ -68,7 +73,7 @@
     )
   )
   
-  (princ "\nBlock Definitions:\n")
+  (princ (AL:T "msg.blockDefinitions2"))
   (foreach block-name (reverse block-names)
     (princ (strcat "- " block-name "\n"))
   )
@@ -78,7 +83,7 @@
 
 (defun c:get-text-bounding-box-size ()
   (vl-load-com)
-  (setq text-entity (car (entsel "\nSelect a text: ")))
+  (setq text-entity (car (entsel (AL:T "prm.selectAText"))))
   (setq textobj (vlax-ename->vla-object text-entity))
   (setq bounding-box (vla-getboundingbox textobj 'minpoint 'maxpoint))
   (setq width (- (cadr (vlax-safearray->list maxpoint)) (cadr (vlax-safearray->list minpoint))))
@@ -120,15 +125,15 @@
   
   ;(tblsearch "appid" appName)
   ;; Create a line object
-  (setq p1 (getpoint "Select the first point of the line: "))
-  (setq p2 (getpoint "Select the second point of the line: "))
+  (setq p1 (getpoint (AL:T "prm.selectTheFirstPointOf")))
+  (setq p2 (getpoint (AL:T "prm.selectTheSecondPointOf")))
   (setq lineObj (entmakex (list '(0 . "LINE") (cons 10 p1) (cons 11 p2))))
 
   ;; Check if APPID is registered, if not, register it
   (if (not (tblsearch "appid" appName))
     (progn
       (regapp appName)
-      (princ "\nAppID registered.\n")
+      (princ (AL:T "msg.appidRegistered"))
     )
   )
 
@@ -148,13 +153,13 @@
 
   ;; Attach the XData to the line object
   (entmod (append (entget lineObj) (list (list -3  xdataList))))
-  (princ "\nXData has been added to the line.\n")
+  (princ (AL:T "msg.xdataHasBeenAddedTo"))
   (princ)
 )
 
 (defun c:GPTGetXData ( / lineObj xdataList )
   ;; Select a line object to retrieve XData
-  (setq lineObj (car (entsel "\nSelect a line to view XData: ")))
+  (setq lineObj (car (entsel (AL:T "prm.selectALineToView"))))
   
   ;(entget lineObj '("MyApp"))
 
@@ -164,13 +169,13 @@
   ;; Display the XData
   (if xdataList
     (progn
-      (princ "\nXData found for this line:\n")
+      (princ (AL:T "msg.xdataFoundForThisLine"))
       (foreach x xdataList
         (princ x)
         (princ "\n")
       )
     )
-    (princ "\nNo XData found for this entity.\n")
+    (princ (AL:T "msg.noXdataFoundForThis"))
   )
   (princ)
 )
@@ -183,7 +188,7 @@
   (if ss
     (progn
       (setq num_objects (sslength ss))
-      (prompt (strcat "\nNumber of selected objects: " (itoa num_objects)))
+      (prompt (strcat (AL:T "msg.numberOfSelectedObjects") (itoa num_objects)))
       
       ; Loop through the selected objects
       (setq index '0)
@@ -192,10 +197,10 @@
         (setq index (1+ index)) ; Increase index by 1.
         
         ; Do something with the selected entity (replace the following line with your desired action)
-        (prompt (strcat "\nSelected entity name: " (vl-princ-to-string entity)))
+        (prompt (strcat (AL:T "msg.selectedEntityName") (vl-princ-to-string entity)))
       )
     )
-    (prompt "\nNo objects selected.")
+    (prompt (AL:T "msg.noObjectsSelected2"))
   )
   (princ)
 )
@@ -211,12 +216,12 @@
       (if xdata
         (progn
           (setq customData (cdr (assoc 1070 xdata))) ; Replace 1070 with the DXF code of the specific data you want to extract
-          (prompt (strcat "\nCustom Data: " (itoa customData)))
+          (prompt (strcat (AL:T "msg.customData") (itoa customData)))
         )
-        (prompt "\nNo Xdata found.")
+        (prompt (AL:T "msg.noXdataFound"))
       )
     )
-    (prompt "\nNo entity selected.")
+    (prompt (AL:T "msg.noEntitySelected3"))
   )
   (princ)
 )
@@ -280,7 +285,7 @@
       (setq
         cnt 0
         ssl (sslength ss)
-        tmp (strcat " of " (itoa ssl))
+        tmp (strcat (AL:T "txt.of") (itoa ssl))
       )
       (if verbose
         (princ "\n")
@@ -302,7 +307,7 @@
 
         (if verbose
           (princ
-            (strcat "\rRemoving extended entity data belonging to application "
+            (strcat (AL:T "msg.removingExtendedEntityDataBelonging")
                     appname
                     "..."
                     (itoa cnt)
@@ -398,10 +403,10 @@
       (foreach item blockCounts
         (setq blockName (car item))
         (setq count (cdr item))
-        (prompt (strcat "\nBlock: " blockName ", Count: " (itoa count)))
+        (prompt (strcat (AL:T "msg.block8") blockName (AL:T "txt.count") (itoa count)))
       )
     )
-    (prompt "\nNo selection found.")
+    (prompt (AL:T "msg.noSelectionFound"))
   )
   (princ)
 )
@@ -450,7 +455,7 @@
 
 ;--------------------------------------------------------------
 (defun c:SelectByPline()
-  (setq ent (car (entsel "\nSelect Pline: ")))
+  (setq ent (car (entsel (AL:T "prm.selectPline"))))
   (setq points (MeasurePointsAlongPolyline ent))  ;每m一點，不是Pline會出錯。
   (ZoomToPolyline points)                         ;縮放整條Pline, 才可以(ssget "f" points)
   (setq blkss (ssget "f" points))                 ;ssget "f" 籬選。
@@ -471,7 +476,7 @@
 ;
 (defun arcsin (sn)
   (cond
-    ((> (abs sn) 1.0) (prompt " Arc-sine error."))
+    ((> (abs sn) 1.0) (prompt (AL:T "msg.arcSineError")))
     ((equal (abs sn) 1.0 0.000000001)
        (* sn (/ pi 2)))
     ((zerop sn)
@@ -572,7 +577,7 @@
 
       ;(command "line" pt projectionPoint "")
     )
-    (prompt "\nError: Invalid input.")
+    (prompt (AL:T "msg.errorInvalidInput"))
   )
   prjPoint
 )
@@ -823,7 +828,7 @@
   (repeat 10000
     (setq result (vxv1 v1 v2))) ;<--------------Function to be test
   (setq elapsed-time (/ (- (get-current-time) start-time) 10.0))
-  (princ (strcat "Result1: " (vl-princ-to-string result) ", Execution Time: " (rtos elapsed-time 2 3) " ns\n"))
+  (princ (strcat (AL:T "msg.result1") (vl-princ-to-string result) (AL:T "txt.executionTime") (rtos elapsed-time 2 3) " ns\n"))
   (princ)
 )
 
@@ -832,7 +837,7 @@
   (repeat 10000
     (setq result (vxv2 v1 v2))) ;<--------------Function to be test
   (setq elapsed-time (/ (- (get-current-time) start-time) 10.0))
-  (princ (strcat "Result2: " (vl-princ-to-string result) ", Execution Time: " (rtos elapsed-time 2 3) " ns\n"))
+  (princ (strcat (AL:T "msg.result2") (vl-princ-to-string result) (AL:T "txt.executionTime") (rtos elapsed-time 2 3) " ns\n"))
   (princ)
 )
 
@@ -893,7 +898,7 @@
 
 ;2023/11/21 
 (defun ListCols()
-  (setq ent (car (entsel "選取圖塊: ")))
+  (setq ent (car (entsel (AL:T "prm.selectABlock2"))))
   (setq Cols 'nil) ; Cols用來存放所有屬性標籤
   (while (setq col (assoc '2 (entget (setq ent (entnext ent))))) ;是否有屬性標籤
     (setq Cols (append Cols (list (cdr col)))) ;將屬性標籤併入Cols。
@@ -912,7 +917,7 @@
     (setq ch (1+ ch))
   )
   (close file)
-  (prompt (strcat "Data saved to file: " file-path))    
+  (prompt (strcat (AL:T "msg.dataSavedToFile") file-path))    
 )
 
 ;2023/12/01 insertAt, removeAt, replaceAt and swap of items in a list.
@@ -989,8 +994,8 @@
 (setq tolerance 0.0001)
 
 (if (point-on-line test-point start-point end-point tolerance)
-    (princ "The point is on the line segment within tolerance.")
-    (princ "The point is not on the line segment within tolerance.")
+    (princ (AL:T "msg.thePointIsOnThe"))
+    (princ (AL:T "msg.thePointIsNotOn"))
 )
 (princ)
 )
@@ -1107,7 +1112,7 @@
 ;Reference dwg at U:\教育訓練\05 AutoLisp\X_PLAN-Jack_Revised.dwg
 (defun c:MatchLine()
   (setvar "attdia" '0)
-  (if (/= (setq num (getint "\nEnter for No drawing number: ")) 'nil)
+  (if (/= (setq num (getint (AL:T "prm.enterForNoDrawingNumber"))) 'nil)
     (command "insert" "MatchLine" pause "1" "" "" "TO" (strcat "CR581/02461-14/" (format num "000")))
     (command "insert" "MatchLine" pause "1" "" "" "" "") ;4"": YScale, rotationAngle, "TO" "DWGNO"
   )
@@ -1212,7 +1217,7 @@
 
 ;Modification Machine. Done @ 2024/01/16
 ;Launched by AutoCAD VBA to open dwg file, execution function and data listed in Excel sheet.
-(defun c:modMachine() (princ "click the botton 圖檔檢查 in toolbar.\n"))
+(defun c:modMachine() (princ (AL:T "msg.clickTheDrawingCheckButton")))
 
 ;FST Slab cross section generator @ 2D XY plane.
 ;
@@ -1389,10 +1394,10 @@
 )
 
 (defun GetFSTCrossSection(slab slabChk CFL Track Tunnel offset wwLR 3rdLR)
-  (setq pt (getpoint "Enter the point near the Track centerline: "))
+  (setq pt (getpoint (AL:T "prm.enterAPointNearThe")))
   ;(setq pt '(281708.0 2.76426e+06 0.0)) ;For debug
   (setq p (car (getpw pt)))
-  (setq wp (getpoint "Work point: "))
+  (setq wp (getpoint (AL:T "prm.workPoint")))
   ;(setq wp '(281737.0 2.76424e+06 0.0)) ;For debug 
   (setq offset (/ (getH p) 1000.0)) ;override the given offset.
 (GetFSTCrossSection1 slab slabChk CFL Track Tunnel offset wwLR 3rdLR p wp)
@@ -1403,9 +1408,9 @@
   ;initial the edge points list
   (setq Lplinepts 'nil Rplinepts 'nil)
   
-  (setq pt (getpoint "Enter the strat point near the Track centerline: "))
+  (setq pt (getpoint (AL:T "prm.enterTheStartPointNear")))
   (setq p1 (car (getpw pt)))
-  (setq pt (getpoint "Enter the strat point near the Track centerline: "))
+  (setq pt (getpoint (AL:T "prm.enterTheStartPointNear")))
   (setq p2 (car (getpw pt)))
   (setq p p1)
   (while (< p p2) 
@@ -1487,15 +1492,15 @@
   (setq configstr (getsetting "FST" "CrossSection" "configStr" "(\"FSTSlabTR-258\" \"FSTSlabTR-338\" \"TR-700FL\" \"3RLeftTrack\" \"FSTInvertTR-700\" -0.060 -1 1)"))
   (setq cfglst (read configstr))
   (while option
-    (initget 128 "[設定(S) 顯示目前設定(V) FST版邊(E) FST斷面(U) 步道在左(1) 步道在右(2) 導電軌在左(3) 導電軌在右(4) 結束(X)]")
-    (if (null (setq option (getkword "\nEnter an option:\n[設定(S)/顯示目前設定(V)/FST版邊(E)/FST斷面(U)/步道在左(1)/步道在右(2)/導電軌在左(3)/導電軌在右(4)/結束(X)]<Enter>")))
+    (initget 128 (AL:T "txt.settingsSShowVFst"))
+    (if (null (setq option (getkword (AL:T "prm.enterAnOptionSettingsS2"))))
       (setq option "Enter")
     )
     (setq option (strcase option))
     (cond ;根據選擇執行相應的程式。
       ((equal option "S")
         (progn
-          (setq configStr (getstring "\n請輪入設定值: "))
+          (setq configStr (getstring (AL:T "prm.enterTheSettingValue2")))
 	  (savesetting "FST" "CrossSection" "configStr" configStr)
         )
        )
@@ -1568,7 +1573,7 @@
 ;Generate the slab cross setions. Apply Slab L/R end alogritm.
 
 ;Slab Rebar generator.
-(defun SlabRebar() (princ "To be implemented."))
+(defun SlabRebar() (princ (AL:T "msg.toBeImplemented")))
 
 
 ;2024/1/30
@@ -1580,11 +1585,11 @@
 ;2024/08/30
 (defun c:FilletPoints ( / pt1 pt2 pt3 pt4 r angle1 angle2 bisector pt-center pt-tangent1 pt-tangent2)
   ;; 提示用者輪入點和半徑
-  (setq pt1 (getpoint "\nSelect first point of first line: "))
-  (setq pt2 (getpoint pt1 "\nSelect second point of first line: "))
-  (setq pt3 (getpoint "\nSelect first point of second line: "))
-  (setq pt4 (getpoint pt3 "\nSelect second point of second line: "))
-  (setq r (getdist "\nEnter the radius of the fillet: "))
+  (setq pt1 (getpoint (AL:T "prm.selectFirstPointOfFirst")))
+  (setq pt2 (getpoint pt1 (AL:T "txt.selectSecondPointOfFirst")))
+  (setq pt3 (getpoint (AL:T "prm.selectFirstPointOfSecond")))
+  (setq pt4 (getpoint pt3 (AL:T "txt.selectSecondPointOfSecond")))
+  (setq r (getdist (AL:T "prm.enterTheRadiusOfThe")))
 
   ;; 計算兩線段的角度
   (setq angle1 (angle pt1 pt2))
@@ -1601,9 +1606,9 @@
   (setq pt-tangent2 (polar pt-center (- bisector (/ pi 2)) r))
 
   ;; 顯示結果
-  (princ "\nTangent point 1: ")
+  (princ (AL:T "msg.tangentPoint1"))
   (princ pt-tangent1)
-  (princ "\nTangent point 2: ")
+  (princ (AL:T "msg.tangentPoint2"))
   (princ pt-tangent2)
 
   (princ) ;; 結束函式
@@ -1621,7 +1626,7 @@
 	     (cons 11 pt) '(210 0.0 0.0 1.0) '(73 . 1))))
 
   (setq bContinue nil)
-  (setq ch (car (setq pw (getpw (getpoint "\n點1: ")))))
+  (setq ch (car (setq pw (getpw (getpoint (AL:T "prm.point1"))))))
   (setq LR (if (> (cadr pw) 0) 1.0 -1.0))
   (OsmodeOff)
   (setq EXLO 2.83) ;Extension line offset from track centerline
@@ -1632,7 +1637,7 @@
   (setq ang (+ ang (* (1+ LR) 90.0)))
   (command "insert" "DIM-LINE" pt 1 "" ang)
   (OsmodeReturn)
-  (while (setq pt2 (getpoint "\n點2: "))
+  (while (setq pt2 (getpoint (AL:T "prm.point22")))
     (OsmodeOff)
     (if bContinue (progn 
                     (setq pt (getxy ch (* EXLO LR)))
@@ -1676,8 +1681,8 @@
   )
   (setq filterList (append filterList (list '(-4 . "OR>"))))
   
-  (setq pt1 (getpoint "\n點1: "))
-  (setq pt2 (getpoint "\n點2: "))
+  (setq pt1 (getpoint (AL:T "prm.point1")))
+  (setq pt2 (getpoint (AL:T "prm.point22")))
   (setq ch1 (car (getpw pt1)))
   (setq ch2 (car (getpw pt2)))
   
@@ -1700,7 +1705,7 @@
   (setq ss (ssget "F" pts filterList))
 
   (sssetfirst nil ss)
-  (princ (strcat (itoa (sslength ss)) " blocks selected"))
+  (princ (strcat (itoa (sslength ss)) (AL:T "txt.blocksSelected")))
   (princ)
 )
 
@@ -1759,7 +1764,7 @@
 ;2024/10/04
 (defun c:putCWR()
   (setq CWRlength '250) ;CWR 長度。
-  (setq pw (getpw (getpoint "\nStart point of CWR: ")))
+  (setq pw (getpw (getpoint (AL:T "prm.startPointOfCwr"))))
   (setq ch1 (car pw))
   (setq LR (if (> (cadr pw) 0) 1.0 -1.0))
   (setq deviation 1.0)
@@ -1776,13 +1781,13 @@
 )
 
 (defun c:putCWR2()
-  (setq pw (getpw (getpoint "\nStart point of CWR: ")))
-  (setq pw2 (getpw (getpoint "\nEnd point of CWR: ")))
+  (setq pw (getpw (getpoint (AL:T "prm.startPointOfCwr"))))
+  (setq pw2 (getpw (getpoint (AL:T "prm.endPointOfCwr"))))
   (setq ch1 (car pw))
   (setq ch2 (car pw2))
   (setq LR (if (> (cadr pw) 0) 1.0 -1.0))
   (setq ent (DrawOffsetLine ch1 ch2 (* 0.7535 LR)))
-  (princ (strcat "\nCWR length: " (rtos (setq plength (vla-get-length (vlax-ename->vla-object ent))) 2 3) "m laid."))
+  (princ (strcat (AL:T "msg.cwrLength") (rtos (setq plength (vla-get-length (vlax-ename->vla-object ent))) 2 3) (AL:T "txt.mLaid")))
   (princ)
 )
 
@@ -2214,7 +2219,7 @@
 
 
   ;; Done
-  (princ "\nTexts exported to Excel successfully.")
+  (princ (AL:T "msg.textsExportedToExcelSuccessfully"))
   (princ)
 )
 
@@ -2232,7 +2237,7 @@
 
 (defun c:ImportTextsFromExcel ()
   (setq dx '(3.1 3.85 3.7 3.7 3.2 2.72 3.12 3.5 3.98 0.0))
-  (setq pt (getpoint "\n位置: "))
+  (setq pt (getpoint (AL:T "prm.position")))
   (setq inspt pt)
   (setq r 0)
   (setq c 0)
@@ -2263,7 +2268,7 @@
   (setq a 1)
   (while (setq ent (car (entsel)))
     (setXdata "CWR" (setq str (strcat "UPR" (csFormat a "00"))) ent)
-    (princ ent) (princ (strcat " 中已加入了擴充資料 CWR " str "。"))
+    (princ ent) (princ (strcat (AL:T "msg.addedExtendedDataCwr") str (AL:T "txt.text5")))
     (setq a (1+ a))
   )
   (princ)
@@ -2292,7 +2297,7 @@
 ;2024/10/23
 ;--------------------------------------------------------------
 (defun c:SelectByPlineBlk()
-  (setq ent (car (entsel "\nSelect Pline: ")))
+  (setq ent (car (entsel (AL:T "prm.selectPline"))))
   (setq points (MeasurePointsAlongPolyline ent))  ;每m一點，不是Pline會出錯。
   (ZoomToPolyline points)                         ;縮放整條Pline, 才可以(ssget "f" points)
   (setq blkss (ssget "f" points '((0 . "INSERT"))))                 ;ssget "f" 籬選。
@@ -2348,7 +2353,7 @@
 
 (defun c:load_ALToolBAR()
   (if (not (check-cuix-loaded "ALTOOLBAR"))
-    (command "_cuiload" "D:\\AlignmentTools\\Program\\ALToolBar.cuix"))
+    (command "_cuiload" (strcat (AL:Root) "\\Program\\ALToolBar.cuix")))
 )
 
 (defun c:Unload_ALToolBAR()
@@ -2375,7 +2380,7 @@
   (setq DL 11.65 ;in meter
         DB 3.175 ;in meter
         direction -1)
-  (setq pt1 (getpoint "\n1st Boogie At: "))
+  (setq pt1 (getpoint (AL:T "prm.1stBogieAt")))
   (OsmodeOff)
   (setq ch1 (car (getpw pt1)))
   (setq ch2 (getNextChAtD ch1 DL direction))
@@ -2511,8 +2516,7 @@
     (if (equal inkey '(2 97)) (command "acoptions")) ;"A" Select ALD 
     (if (equal inkey '(2 100)) (progn (cloneEnt entA) (cloneEnt entB) (cloneEnt entC))) ;"D" to duplicate a train 
     (if (and (= 5 (car inkey)) (not STOPTrain))(progn
-    (princ "\nNumpad + - to focus on Car A,B,C. \nS to toggle Train Stop or Departure.
-    		\nA to select ALD. \nD to duplicate a train.")			   
+    (princ (AL:T "msg.numpadToFocusOnCar"))			   
     (setq entdata (entget entA))
     (setq ch (car (getpw (cadr inkey))))
     (setq ch (+ ch CarTab))
@@ -2586,8 +2590,7 @@
     (if (equal inkey '(2 97)) (command "acoptions")) ;"A" Select ALD 
     (if (equal inkey '(2 100)) (progn (cloneEnt entA))) ;"D" to duplicate a train 
     (if (and (= 5 (car inkey)) (not STOPTrain))(progn
-    (princ "\nNumpad + - to focus on Car A,B,C. \nS to toggle Train Stop or Departure.
-    		\nA to select ALD. \nD to duplicate a train.")			   
+    (princ (AL:T "msg.numpadToFocusOnCar"))			   
     (setq entdata (entget entA))
     (setq ch (car (getpw (cadr inkey))))
     (setq pt (append (getxy ch 0) '(0)))
@@ -2607,7 +2610,7 @@
       (setq entdata (subst (cons 1 (strcat "IRJ " (csFormat ch "0+000.000"))) (assoc 1 entdata) entdata))
       (entmod entdata)))
     
-      (grtext -1 (strcat "里程 = " (csFormat ch "0+000.000")) 1)
+      (grtext -1 (strcat (AL:T "txt.chainage") (csFormat ch "0+000.000")) 1)
 
     (if (= (cadr inkey) 120) (setq bContinue nil)) ;quit while "x" pressed
     (setq FB 0)
@@ -2678,8 +2681,7 @@
     (if (equal inkey '(2 100)) (progn (cloneEnt entA)
 					        (cloneEnt entB) (cloneEnt entC))) ;"D" to duplicate a train 
     (if (equal inkey '(2 104))(progn ;"H" to show help.
-    (princ "\nNumpad + - to focus on Car A,B,C. \nS to toggle Train Stop or Departure.
-    		\nA to select ALD. \nD to duplicate a train.")))			   
+    (princ (AL:T "msg.numpadToFocusOnCar"))))			   
     (if (and (= 5 (car inkey)) (not STOPTrain)) (progn
     (setq Strentdata (subst (cons 1 (toHHMMSS TimeNow)) (assoc 1 Strentdata) Strentdata))
     (entmod Strentdata)
@@ -2716,7 +2718,7 @@
 
       (if (= (fix (rem TimeNow 3))  0)
 	(progn
-	  (grtext -1 (strcat "Train No.: " (csformat TrainNo "000") " @" (csformat IniCh "0+000.000")) 1)
+	  (grtext -1 (strcat (AL:T "txt.trainNo") (csformat TrainNo "000") " @" (csformat IniCh "0+000.000")) 1)
 	  ))
 
       (setq entdata (entget entB))
@@ -3118,7 +3120,7 @@
   (vl-load-com) ; Ensure Visual LISP is loaded
 
   ;; Prompt user to select MText object
-  (setq ent (car (entsel "\nSelect MText object: ")))
+  (setq ent (car (entsel (AL:T "prm.selectMtextObject"))))
 
   ;; Check if entity is valid
   (if (and ent
@@ -3147,7 +3149,7 @@
         (ActiveCellDown)
       
     )
-    (prompt "\nInvalid selection. Please select an MText object.")
+    (prompt (AL:T "msg.invalidSelectionPleaseSelectAn"))
   )
 
   (princ)
@@ -3166,7 +3168,7 @@
 ;2025/04/18 Exchange data "ACAD_TABLE" values with excel cells.
 (defun c:ExgWithExcel ()
   ;; Get active document
-  (setq Ans (getstring "Import from excel?(Y/y/Enter)"))
+  (setq Ans (getstring (AL:T "prm.importFromExcelYY")))
   (setq Import (if (or (= "Y" Ans)(= "y" Ans)(= "" Ans)) T nil))
   ;; Select all table entities
   (setq en (car (entsel)))
@@ -3201,9 +3203,9 @@
           (setq row (1+ row))
         )
 
-      (princ "\nTable data exported to Excel successfully.")
+      (princ (AL:T "msg.tableDataExportedToExcel"))
     )
-    (prompt "\nNo ACAD_TABLE entities found.")
+    (prompt (AL:T "msg.noAcadTableEntitiesFound"))
   )
   (princ)
 )
@@ -3211,7 +3213,7 @@
 ;2025/04/19 Get Station Center EN value.
 (defun c:GetSCEN()
   (getExcel)
-  (setq pt (getpoint "\n點: "))
+  (setq pt (getpoint (AL:T "prm.point3")))
   (chALD "B00DH.ALD")
   (setq pw1 (getpw pt))
   (chALD "B00UH.ALD")
@@ -3242,9 +3244,9 @@
 )
 
 (defun c:AAE ( / p1 p3 p2 vec dir len ent)
-  (prompt "\n請指定起點 (p1)：")
+  (prompt (AL:T "msg.specifyTheStartPointP1"))
   (setq p1 (getpoint))
-  (prompt "\n請指定終點 (p3)：")
+  (prompt (AL:T "msg.specifyTheEndPointP3"))
   (setq p3 (getpoint))
   (if (and p1 p3)
     (progn
@@ -3300,9 +3302,9 @@
         )
         (setq i (1+ i))
       )
-      (princ (strcat "\nDone. Checked " (itoa (sslength ss)) " polylines."))
+      (princ (strcat (AL:T "msg.doneChecked") (itoa (sslength ss)) (AL:T "txt.polylines")))
     )
-    (princ "\nNo polylines found.")
+    (princ (AL:T "msg.noPolylinesFound"))
   )
   (princ)
 )
@@ -3396,7 +3398,7 @@
 (defun pop-from-stack ()
   (if my-stack
     (setq popped-element (car my-stack))
-    (prompt "Stack is empty.")
+    (prompt (AL:T "msg.stackIsEmpty"))
   )
   (setq my-stack (cdr my-stack))
   popped-element
@@ -3410,7 +3412,7 @@
 
 (setq popped-element (pop-from-stack))
 (if popped-element
-  (prompt (strcat "Popped element: " (rtos popped-element)))
+  (prompt (strcat (AL:T "msg.poppedElement") (rtos popped-element)))
 )
 
 |;

@@ -112,11 +112,11 @@
   (princ))
 
 ;;; ---- FuLisp ------------------------------------------------------------------
-;;; The commands of the ribbon tab "FU Tools" live in Program\SuperTools\FuLisp.lsp (3.6 MB).  They are only
+;;; The commands of the ribbon tab "FU Tools" live in Program\FuLisp.lsp (3.6 MB).  They are only
 ;;; registered as autoload stubs here: the file is loaded the first time one of the commands is used.
 ;;; A command that is already defined (FuLisp loaded by your own start-up) is left alone.
 (defun AL:AutoloadFu (/ f)
-  (setq f (strcat (AL:Base) "SuperTools\\FuLisp"))
+  (setq f (strcat (AL:Base) "FuLisp"))
   (if (findfile (strcat f ".lsp"))
     (foreach c '("ADDD" "MDIM20" "TXED" "CT2" "TXBB" "TBSET" "TBSET2" "EX2TB" "LYVO" "LYVN1" "LYVN2" "LYOC" "LYRN" "LYEN" "LYRB" "LYADD" "LYDEL" "LYPT" "LYMV" "SFALL" "SFRP" "SFADD" "SFDEL" "SFPT" "SFXR" "SFAM" "SFOP" "SFOT" "SFIP" "BKATPT" "BKATPT2" "MMB" "MLen" "LDIV" "LMRK" "IBCH" "IBCC" "IMCC" "IBSS" "IMRR" "IMAA" "LAYBT" "BKCB" "BKMM" "BKAL" "ATTED" "ATT2T")
       (if (not (boundp (read (strcat "c:" c)))) (autoload f (list c))))))
