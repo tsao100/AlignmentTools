@@ -1,6 +1,7 @@
-version	2026/12/29 13:32:03
-manifest	1efe360938eafb1ea55b0e7d5e5c96a0284180389d0ed18b914b72731ef74ad7
-note	i18n of FU lisp.
+version	2026/12/29 13:50:49
+manifest	197fb95039f863103f129c2a5baecc84d1e8a55882400705689a6a8b32c39d1f
+note	Remove *.mnr
+log	2026/12/29 13:50:49	Remove *.mnr
 log	2026/12/29 13:32:03	i18n of FU lisp.
 log	2026/12/28 22:21:29	2DTOOLS icon fix.
 log	2026/12/28 12:40:37	Independent from Office, Excel, VBE
